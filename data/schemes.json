@@ -1,0 +1,724 @@
+{
+ "checked": "21 December 2026",
+ "situations": {
+  "student": {
+   "en": "I am studying",
+   "hi": "मैं पढ़ रही हूँ",
+   "ur": "میں پڑھ رہی ہوں"
+  },
+  "job": {
+   "en": "I want a job or better work",
+   "hi": "मुझे नौकरी या बेहतर काम चाहिए",
+   "ur": "مجھے نوکری یا بہتر کام چاہیے"
+  },
+  "business": {
+   "en": "I run or want to start a business",
+   "hi": "मैं व्यवसाय चलाती हूँ या शुरू करना चाहती हूँ",
+   "ur": "میں کاروبار چلاتی ہوں یا شروع کرنا چاہتی ہوں"
+  },
+  "shg": {
+   "en": "I am in or want to join a self-help group",
+   "hi": "मैं स्वयं सहायता समूह में हूँ या जुड़ना चाहती हूँ",
+   "ur": "میں سیلف ہیلپ گروپ میں ہوں یا شامل ہونا چاہتی ہوں"
+  },
+  "pregnant": {
+   "en": "I am pregnant or have a baby",
+   "hi": "मैं गर्भवती हूँ या मेरा छोटा बच्चा है",
+   "ur": "میں حاملہ ہوں یا میرا چھوٹا بچہ ہے"
+  },
+  "daughter": {
+   "en": "I have a young daughter",
+   "hi": "मेरी छोटी बेटी है",
+   "ur": "میری چھوٹی بیٹی ہے"
+  },
+  "low_income": {
+   "en": "Our family income is low",
+   "hi": "हमारी पारिवारिक आय कम है",
+   "ur": "ہماری خاندانی آمدنی کم ہے"
+  },
+  "widow": {
+   "en": "I am a widow or single woman",
+   "hi": "मैं विधवा या अकेली महिला हूँ",
+   "ur": "میں بیوہ یا اکیلی عورت ہوں"
+  },
+  "senior": {
+   "en": "I am 60 or older",
+   "hi": "मेरी उम्र 60 या उससे अधिक है",
+   "ur": "میری عمر 60 یا اس سے زیادہ ہے"
+  },
+  "violence": {
+   "en": "I am facing violence or abuse",
+   "hi": "मैं हिंसा या दुर्व्यवहार झेल रही हूँ",
+   "ur": "میں تشدد یا بدسلوکی کا سامنا کر رہی ہوں"
+  }
+ },
+ "items": [
+  {
+   "id": "ssy",
+   "cat": "money",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "daughter"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Sukanya Samriddhi Yojana",
+    "hi": "सुकन्या समृद्धि योजना",
+    "ur": "سکنیا سمردھی یوجنا"
+   },
+   "benefit": {
+    "en": "Savings account for a daughter at 8.2% a year (October-December 2026 rate), tax-free. Deposit ₹250 to ₹1.5 lakh a year.",
+    "hi": "बेटी के लिए बचत खाता, 8.2% सालाना ब्याज (अक्टूबर-दिसंबर 2026 की दर), कर-मुक्त। साल में ₹250 से ₹1.5 लाख जमा करें।",
+    "ur": "بیٹی کے لیے بچت کھاتہ، 8.2% سالانہ سود (اکتوبر-دسمبر 2026 کی شرح)، ٹیکس سے مستثنیٰ۔ سال میں ₹250 سے ₹1.5 لاکھ جمع کریں۔"
+   },
+   "who": {
+    "en": "Parents or guardians of a girl under 10 years.",
+    "hi": "10 साल से कम उम्र की बेटी के माता-पिता या अभिभावक।",
+    "ur": "10 سال سے کم عمر بیٹی کے والدین یا سرپرست۔"
+   },
+   "how": {
+    "en": "Open at a post office or bank with the girl's birth certificate and the parent's KYC.",
+    "hi": "बेटी के जन्म प्रमाणपत्र और माता-पिता के KYC के साथ डाकघर या बैंक में खोलें।",
+    "ur": "بیٹی کے پیدائشی سرٹیفکیٹ اور والدین کے KYC کے ساتھ ڈاک خانے یا بینک میں کھولیں۔"
+   },
+   "link": "https://www.indiapost.gov.in",
+   "rural": null
+  },
+  {
+   "id": "pmmvy",
+   "cat": "health",
+   "ages": [
+    "18-25",
+    "26-59"
+   ],
+   "tags": [
+    "pregnant"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "hi": "प्रधानमंत्री मातृ वंदना योजना (PMMVY)",
+    "ur": "پردھان منتری ماترو وندنا یوجنا (PMMVY)"
+   },
+   "benefit": {
+    "en": "₹5,000 for the first child (two instalments), ₹6,000 if the second child is a girl.",
+    "hi": "पहले बच्चे के लिए ₹5,000 (दो किस्तों में), दूसरी संतान बेटी हो तो ₹6,000।",
+    "ur": "پہلے بچے کے لیے ₹5,000 (دو قسطوں میں)، دوسری اولاد بیٹی ہو تو ₹6,000۔"
+   },
+   "who": {
+    "en": "Pregnant and breastfeeding women; register within 270 days of the birth.",
+    "hi": "गर्भवती और स्तनपान कराने वाली महिलाएँ; जन्म के 270 दिनों के भीतर पंजीकरण।",
+    "ur": "حاملہ اور دودھ پلانے والی خواتین؛ پیدائش کے 270 دن کے اندر رجسٹریشن۔"
+   },
+   "how": {
+    "en": "Register through your anganwadi worker or ASHA, or online on the PMMVY portal.",
+    "hi": "अपनी आंगनवाड़ी कार्यकर्ता या आशा के ज़रिए, या PMMVY पोर्टल पर ऑनलाइन पंजीकरण करें।",
+    "ur": "اپنی آنگن واڑی کارکن یا آشا کے ذریعے، یا PMMVY پورٹل پر آن لائن رجسٹریشن کریں۔"
+   },
+   "link": "https://www.myscheme.gov.in/schemes/pmmvy",
+   "rural": null
+  },
+  {
+   "id": "mudra",
+   "cat": "business",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "business"
+   ],
+   "status": "open",
+   "name": {
+    "en": "PM Mudra Yojana",
+    "hi": "प्रधानमंत्री मुद्रा योजना",
+    "ur": "پی ایم مدرا یوجنا"
+   },
+   "benefit": {
+    "en": "Collateral-free business loans: Shishu up to ₹50,000, Kishore up to ₹5 lakh, Tarun up to ₹10 lakh, Tarun Plus up to ₹20 lakh (after repaying a Tarun loan).",
+    "hi": "बिना गारंटी व्यवसाय ऋण: शिशु ₹50,000 तक, किशोर ₹5 लाख तक, तरुण ₹10 लाख तक, तरुण प्लस ₹20 लाख तक (तरुण ऋण चुकाने के बाद)।",
+    "ur": "بغیر ضمانت کاروباری قرض: ششو ₹50,000 تک، کشور ₹5 لاکھ تک، ترون ₹10 لاکھ تک، ترون پلس ₹20 لاکھ تک (ترون قرض ادا کرنے کے بعد)۔"
+   },
+   "who": {
+    "en": "Small non-farm businesses: shops, tailoring, beauty, food, services, trading.",
+    "hi": "छोटे ग़ैर-कृषि व्यवसाय: दुकान, सिलाई, ब्यूटी, खाना, सेवाएँ, व्यापार।",
+    "ur": "چھوٹے غیر زرعی کاروبار: دکان، سلائی، بیوٹی، کھانا، خدمات، تجارت۔"
+   },
+   "how": {
+    "en": "Apply at any bank or online on JanSamarth (jansamarth.in).",
+    "hi": "किसी भी बैंक में या JanSamarth (jansamarth.in) पर ऑनलाइन आवेदन करें।",
+    "ur": "کسی بھی بینک میں یا JanSamarth (jansamarth.in) پر آن لائن درخواست دیں۔"
+   },
+   "link": "https://www.mudra.org.in",
+   "rural": null
+  },
+  {
+   "id": "standup",
+   "cat": "business",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "business"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Stand-Up India",
+    "hi": "स्टैंड-अप इंडिया",
+    "ur": "اسٹینڈ اپ انڈیا"
+   },
+   "benefit": {
+    "en": "Bank loans of ₹10 lakh to ₹1 crore to start a new (greenfield) business, repayable over up to 7 years. Extended to 31 March 2031.",
+    "hi": "नया (ग्रीनफ़ील्ड) व्यवसाय शुरू करने के लिए ₹10 लाख से ₹1 करोड़ तक का बैंक ऋण, 7 साल तक में चुकाना। 31 मार्च 2031 तक बढ़ाई गई।",
+    "ur": "نیا (گرین فیلڈ) کاروبار شروع کرنے کے لیے ₹10 لاکھ سے ₹1 کروڑ تک کا بینک قرض، 7 سال تک میں ادا کرنا۔ 31 مارچ 2031 تک بڑھائی گئی۔"
+   },
+   "who": {
+    "en": "Women (and SC/ST) entrepreneurs over 18 starting their first venture.",
+    "hi": "पहला उद्यम शुरू करने वाली 18 से अधिक उम्र की महिला (और SC/ST) उद्यमी।",
+    "ur": "پہلا کاروبار شروع کرنے والی 18 سے زیادہ عمر کی خواتین (اور SC/ST) کاروباری۔"
+   },
+   "how": {
+    "en": "Apply at a bank branch, through standupmitra.in or JanSamarth.",
+    "hi": "बैंक शाखा में, standupmitra.in या JanSamarth के ज़रिए आवेदन करें।",
+    "ur": "بینک برانچ میں، standupmitra.in یا JanSamarth کے ذریعے درخواست دیں۔"
+   },
+   "link": "https://www.standupmitra.in",
+   "rural": null
+  },
+  {
+   "id": "new_entre",
+   "cat": "business",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "business"
+   ],
+   "status": "announced",
+   "name": {
+    "en": "Term loans for first-time women entrepreneurs",
+    "hi": "पहली बार की महिला उद्यमियों के लिए टर्म लोन",
+    "ur": "پہلی بار کی خواتین کاروباریوں کے لیے ٹرم لون"
+   },
+   "benefit": {
+    "en": "Announced in the 2025-26 Budget: term loans of up to ₹2 crore for 5 lakh first-time women, SC and ST entrepreneurs over five years.",
+    "hi": "2025-26 के बजट में घोषणा: पाँच साल में 5 लाख पहली बार की महिला, SC और ST उद्यमियों को ₹2 करोड़ तक का टर्म लोन।",
+    "ur": "2025-26 کے بجٹ میں اعلان: پانچ سال میں 5 لاکھ پہلی بار کی خواتین، SC اور ST کاروباریوں کو ₹2 کروڑ تک کا ٹرم لون۔"
+   },
+   "who": {
+    "en": "First-time women entrepreneurs.",
+    "hi": "पहली बार की महिला उद्यमी।",
+    "ur": "پہلی بار کی خواتین کاروباری۔"
+   },
+   "how": {
+    "en": "Ask your bank whether it has started; details may change.",
+    "hi": "अपने बैंक से पूछें कि यह शुरू हुई है या नहीं; विवरण बदल सकते हैं।",
+    "ur": "اپنے بینک سے پوچھیں کہ یہ شروع ہوئی ہے یا نہیں؛ تفصیلات بدل سکتی ہیں۔"
+   },
+   "link": "https://financialservices.gov.in",
+   "rural": null
+  },
+  {
+   "id": "udyam",
+   "cat": "business",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "business"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Udyam Registration (MSME)",
+    "hi": "उद्यम पंजीकरण (MSME)",
+    "ur": "ادیم رجسٹریشن (MSME)"
+   },
+   "benefit": {
+    "en": "Free government registration for your business. Opens the door to priority loans, tenders and MSME schemes.",
+    "hi": "आपके व्यवसाय के लिए मुफ़्त सरकारी पंजीकरण। प्राथमिकता ऋण, टेंडर और MSME योजनाओं का रास्ता खुलता है।",
+    "ur": "آپ کے کاروبار کے لیے مفت سرکاری رجسٹریشن۔ ترجیحی قرض، ٹینڈر اور MSME اسکیموں کا راستہ کھلتا ہے۔"
+   },
+   "who": {
+    "en": "Any micro, small or medium business, including home-based ones.",
+    "hi": "कोई भी सूक्ष्म, लघु या मध्यम व्यवसाय, घर से चलने वाले भी।",
+    "ur": "کوئی بھی مائیکرو، چھوٹا یا درمیانہ کاروبار، گھر سے چلنے والے بھی۔"
+   },
+   "how": {
+    "en": "Register online with Aadhaar on udyamregistration.gov.in. It is free: do not pay agents.",
+    "hi": "udyamregistration.gov.in पर आधार से ऑनलाइन पंजीकरण करें। यह मुफ़्त है: एजेंटों को पैसे न दें।",
+    "ur": "udyamregistration.gov.in پر آدھار سے آن لائن رجسٹریشن کریں۔ یہ مفت ہے: ایجنٹوں کو پیسے نہ دیں۔"
+   },
+   "link": "https://udyamregistration.gov.in",
+   "rural": null
+  },
+  {
+   "id": "nrlm",
+   "cat": "shg",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "shg",
+    "low_income",
+    "business"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Self-help groups (DAY-NRLM)",
+    "hi": "स्वयं सहायता समूह (DAY-NRLM)",
+    "ur": "سیلف ہیلپ گروپ (DAY-NRLM)"
+   },
+   "benefit": {
+    "en": "Women's SHGs get collateral-free bank loans up to ₹20 lakh, interest subvention, a revolving fund and training.",
+    "hi": "महिला SHG को ₹20 लाख तक बिना गारंटी बैंक ऋण, ब्याज छूट, रिवॉल्विंग फ़ंड और प्रशिक्षण मिलता है।",
+    "ur": "خواتین کے SHG کو ₹20 لاکھ تک بغیر ضمانت بینک قرض، سود میں رعایت، ریوالونگ فنڈ اور تربیت ملتی ہے۔"
+   },
+   "who": {
+    "en": "Rural women from poor households, in groups of 10 to 20.",
+    "hi": "ग़रीब परिवारों की ग्रामीण महिलाएँ, 10 से 20 के समूह में।",
+    "ur": "غریب گھرانوں کی دیہی خواتین، 10 سے 20 کے گروپ میں۔"
+   },
+   "how": {
+    "en": "Contact the block office of the State Rural Livelihood Mission or your village CRP (community resource person).",
+    "hi": "राज्य ग्रामीण आजीविका मिशन के ब्लॉक कार्यालय या गाँव की CRP (सामुदायिक संसाधन व्यक्ति) से संपर्क करें।",
+    "ur": "ریاستی دیہی روزگار مشن کے بلاک دفتر یا گاؤں کی CRP (کمیونٹی ریسورس پرسن) سے رابطہ کریں۔"
+   },
+   "link": "https://aajeevika.gov.in",
+   "rural": true
+  },
+  {
+   "id": "lakhpati",
+   "cat": "shg",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "shg",
+    "low_income"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Lakhpati Didi",
+    "hi": "लखपति दीदी",
+    "ur": "لکھ پتی دیدی"
+   },
+   "benefit": {
+    "en": "Support for SHG women to earn at least ₹1 lakh a year: skills, loans and market links. 3.76 crore women had reached it by June 2026; the target is 6 crore by March 2029.",
+    "hi": "SHG महिलाओं को साल में कम से कम ₹1 लाख कमाने में मदद: कौशल, ऋण और बाज़ार से जुड़ाव। जून 2026 तक 3.76 करोड़ महिलाएँ यह कर चुकी थीं; लक्ष्य मार्च 2029 तक 6 करोड़।",
+    "ur": "SHG خواتین کو سال میں کم از کم ₹1 لاکھ کمانے میں مدد: ہنر، قرض اور بازار سے رابطہ۔ جون 2026 تک 3.76 کروڑ خواتین یہ کر چکی تھیں؛ ہدف مارچ 2029 تک 6 کروڑ۔"
+   },
+   "who": {
+    "en": "Women members of SHGs under DAY-NRLM.",
+    "hi": "DAY-NRLM के SHG की महिला सदस्य।",
+    "ur": "DAY-NRLM کے SHG کی خواتین ارکان۔"
+   },
+   "how": {
+    "en": "Ask your SHG or village organisation; there is no separate application.",
+    "hi": "अपने SHG या ग्राम संगठन से पूछें; अलग से आवेदन नहीं।",
+    "ur": "اپنے SHG یا گاؤں کی تنظیم سے پوچھیں؛ الگ درخواست نہیں۔"
+   },
+   "link": "https://lakhpatididi.gov.in",
+   "rural": true
+  },
+  {
+   "id": "osc",
+   "cat": "safety",
+   "ages": [
+    "13-17",
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "violence"
+   ],
+   "status": "open",
+   "name": {
+    "en": "One Stop Centre (Sakhi)",
+    "hi": "वन स्टॉप सेंटर (सखी)",
+    "ur": "ون اسٹاپ سینٹر (سکھی)"
+   },
+   "benefit": {
+    "en": "Free help under one roof for women facing violence: temporary shelter, medical aid, police help, a lawyer and counselling. Girls under 18 are helped together with CHILDLINE.",
+    "hi": "हिंसा झेल रही महिलाओं के लिए एक छत के नीचे मुफ़्त मदद: अस्थायी आश्रय, इलाज, पुलिस मदद, वकील और काउंसलिंग। 18 से कम की लड़कियों की मदद चाइल्डलाइन के साथ।",
+    "ur": "تشدد کا سامنا کرنے والی خواتین کے لیے ایک چھت کے نیچے مفت مدد: عارضی پناہ، علاج، پولیس مدد، وکیل اور کاؤنسلنگ۔ 18 سے کم لڑکیوں کی مدد چائلڈ لائن کے ساتھ۔"
+   },
+   "who": {
+    "en": "Any woman or girl, of any age, caste, religion or marital status.",
+    "hi": "कोई भी महिला या लड़की, किसी भी उम्र, जाति, धर्म या वैवाहिक स्थिति की।",
+    "ur": "کوئی بھی عورت یا لڑکی، کسی بھی عمر، ذات، مذہب یا ازدواجی حیثیت کی۔"
+   },
+   "how": {
+    "en": "Call 181 to be connected, or walk in. There is one in almost every district.",
+    "hi": "जुड़ने के लिए 181 पर कॉल करें, या सीधे जाएँ। लगभग हर ज़िले में एक है।",
+    "ur": "جڑنے کے لیے 181 پر کال کریں، یا سیدھے جائیں۔ تقریباً ہر ضلع میں ایک ہے۔"
+   },
+   "link": "https://wcd.gov.in",
+   "rural": null
+  },
+  {
+   "id": "ujjwala",
+   "cat": "home",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "low_income"
+   ],
+   "status": "open",
+   "name": {
+    "en": "PM Ujjwala Yojana",
+    "hi": "प्रधानमंत्री उज्ज्वला योजना",
+    "ur": "پی ایم اجولا یوجنا"
+   },
+   "benefit": {
+    "en": "Free LPG connection in the woman's name for poor households.",
+    "hi": "ग़रीब परिवारों के लिए महिला के नाम पर मुफ़्त LPG कनेक्शन।",
+    "ur": "غریب گھرانوں کے لیے عورت کے نام پر مفت LPG کنکشن۔"
+   },
+   "who": {
+    "en": "Adult women from poor households without an LPG connection.",
+    "hi": "बिना LPG कनेक्शन वाले ग़रीब परिवारों की वयस्क महिलाएँ।",
+    "ur": "بغیر LPG کنکشن والے غریب گھرانوں کی بالغ خواتین۔"
+   },
+   "how": {
+    "en": "Apply at the nearest LPG distributor or on pmuy.gov.in.",
+    "hi": "नज़दीकी LPG वितरक पर या pmuy.gov.in पर आवेदन करें।",
+    "ur": "قریبی LPG ڈسٹری بیوٹر پر یا pmuy.gov.in پر درخواست دیں۔"
+   },
+   "link": "https://www.pmuy.gov.in",
+   "rural": null
+  },
+  {
+   "id": "pmjay",
+   "cat": "health",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "low_income",
+    "senior"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Ayushman Bharat PM-JAY",
+    "hi": "आयुष्मान भारत PM-JAY",
+    "ur": "آیوشمان بھارت PM-JAY"
+   },
+   "benefit": {
+    "en": "Free hospital treatment up to ₹5 lakh per family per year. Everyone aged 70 and over is covered, whatever the income.",
+    "hi": "प्रति परिवार प्रति वर्ष ₹5 लाख तक मुफ़्त अस्पताल इलाज। 70 और उससे अधिक उम्र के सभी लोग शामिल हैं, आय चाहे जो हो।",
+    "ur": "فی خاندان فی سال ₹5 لاکھ تک مفت اسپتال علاج۔ 70 اور اس سے زیادہ عمر کے سب لوگ شامل ہیں، آمدنی چاہے جو ہو۔"
+   },
+   "who": {
+    "en": "Eligible poor families, and all people aged 70+.",
+    "hi": "पात्र ग़रीब परिवार, और 70+ उम्र के सभी लोग।",
+    "ur": "اہل غریب خاندان، اور 70+ عمر کے سب لوگ۔"
+   },
+   "how": {
+    "en": "Check eligibility and get the card at beneficiary.nha.gov.in or a hospital's Ayushman desk.",
+    "hi": "beneficiary.nha.gov.in पर या अस्पताल के आयुष्मान डेस्क पर पात्रता जाँचें और कार्ड बनवाएँ।",
+    "ur": "beneficiary.nha.gov.in پر یا اسپتال کے آیوشمان ڈیسک پر اہلیت جانچیں اور کارڈ بنوائیں۔"
+   },
+   "link": "https://nha.gov.in/PM-JAY",
+   "rural": null
+  },
+  {
+   "id": "scss",
+   "cat": "money",
+   "ages": [
+    "60+"
+   ],
+   "tags": [
+    "senior"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Senior Citizens Savings Scheme",
+    "hi": "वरिष्ठ नागरिक बचत योजना",
+    "ur": "بزرگ شہری بچت اسکیم"
+   },
+   "benefit": {
+    "en": "Safe savings at 8.2% a year (October-December 2026 rate), interest paid every quarter.",
+    "hi": "8.2% सालाना (अक्टूबर-दिसंबर 2026 की दर) पर सुरक्षित बचत, ब्याज हर तिमाही।",
+    "ur": "8.2% سالانہ (اکتوبر-دسمبر 2026 کی شرح) پر محفوظ بچت، سود ہر سہ ماہی۔"
+   },
+   "who": {
+    "en": "People aged 60 and over.",
+    "hi": "60 और उससे अधिक उम्र के लोग।",
+    "ur": "60 اور اس سے زیادہ عمر کے لوگ۔"
+   },
+   "how": {
+    "en": "Open at a post office or bank.",
+    "hi": "डाकघर या बैंक में खोलें।",
+    "ur": "ڈاک خانے یا بینک میں کھولیں۔"
+   },
+   "link": "https://www.indiapost.gov.in",
+   "rural": null
+  },
+  {
+   "id": "nsap",
+   "cat": "money",
+   "ages": [
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "widow",
+    "senior",
+    "low_income"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Widow and old-age pension (NSAP)",
+    "hi": "विधवा और वृद्धावस्था पेंशन (NSAP)",
+    "ur": "بیوہ اور بڑھاپے کی پنشن (NSAP)"
+   },
+   "benefit": {
+    "en": "Monthly pension for widows and older people on low incomes. The centre pays a share and states add more, so the amount differs by state.",
+    "hi": "कम आय वाली विधवाओं और बुज़ुर्गों के लिए मासिक पेंशन। केंद्र एक हिस्सा देता है और राज्य और जोड़ते हैं, इसलिए राशि राज्य के अनुसार अलग है।",
+    "ur": "کم آمدنی والی بیواؤں اور بزرگوں کے لیے ماہانہ پنشن۔ مرکز ایک حصہ دیتا ہے اور ریاستیں مزید جوڑتی ہیں، اس لیے رقم ریاست کے لحاظ سے الگ ہے۔"
+   },
+   "who": {
+    "en": "Widows aged 40 and over, and older people, from poor households.",
+    "hi": "ग़रीब परिवारों की 40 और उससे अधिक उम्र की विधवाएँ, और बुज़ुर्ग।",
+    "ur": "غریب گھرانوں کی 40 اور اس سے زیادہ عمر کی بیوائیں، اور بزرگ۔"
+   },
+   "how": {
+    "en": "Apply at the gram panchayat, block office or municipal office.",
+    "hi": "ग्राम पंचायत, ब्लॉक कार्यालय या नगर पालिका कार्यालय में आवेदन करें।",
+    "ur": "گرام پنچایت، بلاک دفتر یا میونسپل دفتر میں درخواست دیں۔"
+   },
+   "link": "https://nsap.nic.in",
+   "rural": null
+  },
+  {
+   "id": "skill",
+   "cat": "work",
+   "ages": [
+    "13-17",
+    "18-25",
+    "26-59"
+   ],
+   "tags": [
+    "job",
+    "student"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Skill India Digital Hub",
+    "hi": "स्किल इंडिया डिजिटल हब",
+    "ur": "اسکل انڈیا ڈیجیٹل ہب"
+   },
+   "benefit": {
+    "en": "Free online and centre-based courses with certificates, from tailoring and beauty to IT, healthcare and drones.",
+    "hi": "प्रमाणपत्र के साथ मुफ़्त ऑनलाइन और केंद्र-आधारित कोर्स, सिलाई और ब्यूटी से लेकर IT, स्वास्थ्य सेवा और ड्रोन तक।",
+    "ur": "سرٹیفکیٹ کے ساتھ مفت آن لائن اور مرکز پر مبنی کورس، سلائی اور بیوٹی سے لے کر IT، صحت اور ڈرون تک۔"
+   },
+   "who": {
+    "en": "Anyone who wants to learn a skill for work.",
+    "hi": "काम के लिए कौशल सीखना चाहने वाला कोई भी।",
+    "ur": "کام کے لیے ہنر سیکھنا چاہنے والا کوئی بھی۔"
+   },
+   "how": {
+    "en": "Sign up on skillindiadigital.gov.in.",
+    "hi": "skillindiadigital.gov.in पर साइन अप करें।",
+    "ur": "skillindiadigital.gov.in پر سائن اپ کریں۔"
+   },
+   "link": "https://www.skillindiadigital.gov.in",
+   "rural": null
+  },
+  {
+   "id": "ncs",
+   "cat": "work",
+   "ages": [
+    "18-25",
+    "26-59"
+   ],
+   "tags": [
+    "job"
+   ],
+   "status": "open",
+   "name": {
+    "en": "National Career Service",
+    "hi": "राष्ट्रीय करियर सेवा",
+    "ur": "نیشنل کیریئر سروس"
+   },
+   "benefit": {
+    "en": "Free government job portal with listings, job fairs and career counselling.",
+    "hi": "नौकरियों, रोज़गार मेलों और करियर काउंसलिंग वाला मुफ़्त सरकारी जॉब पोर्टल।",
+    "ur": "نوکریوں، روزگار میلوں اور کیریئر کاؤنسلنگ والا مفت سرکاری جاب پورٹل۔"
+   },
+   "who": {
+    "en": "Job seekers.",
+    "hi": "नौकरी ढूँढने वाले।",
+    "ur": "نوکری ڈھونڈنے والے۔"
+   },
+   "how": {
+    "en": "Register on ncs.gov.in.",
+    "hi": "ncs.gov.in पर पंजीकरण करें।",
+    "ur": "ncs.gov.in پر رجسٹریشن کریں۔"
+   },
+   "link": "https://www.ncs.gov.in",
+   "rural": null
+  },
+  {
+   "id": "hostel",
+   "cat": "work",
+   "ages": [
+    "18-25",
+    "26-59"
+   ],
+   "tags": [
+    "job"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Working women hostels (Sakhi Niwas)",
+    "hi": "कामकाजी महिला छात्रावास (सखी निवास)",
+    "ur": "ملازمت پیشہ خواتین ہاسٹل (سکھی نواس)"
+   },
+   "benefit": {
+    "en": "Safe, low-cost housing for working women, with a crèche for their children, under Mission Shakti.",
+    "hi": "मिशन शक्ति के तहत कामकाजी महिलाओं के लिए सुरक्षित, कम ख़र्च वाला आवास, बच्चों के लिए शिशुगृह के साथ।",
+    "ur": "مشن شکتی کے تحت ملازمت پیشہ خواتین کے لیے محفوظ، کم خرچ رہائش، بچوں کے لیے کریش کے ساتھ۔"
+   },
+   "who": {
+    "en": "Working women, and women training for jobs, away from home.",
+    "hi": "घर से दूर काम करने वाली या नौकरी का प्रशिक्षण ले रही महिलाएँ।",
+    "ur": "گھر سے دور کام کرنے والی یا نوکری کی تربیت لے رہی خواتین۔"
+   },
+   "how": {
+    "en": "Ask the District Women and Child Development office.",
+    "hi": "ज़िला महिला एवं बाल विकास कार्यालय से पूछें।",
+    "ur": "ضلع خواتین و بچوں کی ترقی کے دفتر سے پوچھیں۔"
+   },
+   "link": "https://wcd.gov.in",
+   "rural": null
+  },
+  {
+   "id": "scholar",
+   "cat": "education",
+   "ages": [
+    "13-17",
+    "18-25"
+   ],
+   "tags": [
+    "student"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Scholarships for girls",
+    "hi": "लड़कियों के लिए छात्रवृत्ति",
+    "ur": "لڑکیوں کے لیے وظائف"
+   },
+   "benefit": {
+    "en": "Central and state scholarships for school and college girls (for example AICTE Pragati, CSSS, INSPIRE-SHE). PadhaiDost lists them with deadlines.",
+    "hi": "स्कूल और कॉलेज की लड़कियों के लिए केंद्र और राज्य की छात्रवृत्तियाँ (जैसे AICTE प्रगति, CSSS, INSPIRE-SHE)। पढ़ाईदोस्त इन्हें अंतिम तारीख़ों के साथ दिखाता है।",
+    "ur": "اسکول اور کالج کی لڑکیوں کے لیے مرکزی اور ریاستی وظائف (جیسے AICTE پرگتی، CSSS، INSPIRE-SHE)۔ پڑھائی دوست انہیں آخری تاریخوں کے ساتھ دکھاتا ہے۔"
+   },
+   "who": {
+    "en": "School and college students.",
+    "hi": "स्कूल और कॉलेज के विद्यार्थी।",
+    "ur": "اسکول اور کالج کے طلبہ۔"
+   },
+   "how": {
+    "en": "Apply on the National Scholarship Portal; see PadhaiDost for a finder.",
+    "hi": "राष्ट्रीय छात्रवृत्ति पोर्टल पर आवेदन करें; खोजने के लिए पढ़ाईदोस्त देखें।",
+    "ur": "نیشنل اسکالرشپ پورٹل پر درخواست دیں؛ تلاش کے لیے پڑھائی دوست دیکھیں۔"
+   },
+   "link": "https://four-learningversity.onrender.com/scholarships?group=girls",
+   "rural": null
+  },
+  {
+   "id": "legal",
+   "cat": "safety",
+   "ages": [
+    "13-17",
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "violence"
+   ],
+   "status": "open",
+   "name": {
+    "en": "Free legal aid (NALSA)",
+    "hi": "मुफ़्त क़ानूनी मदद (NALSA)",
+    "ur": "مفت قانونی مدد (NALSA)"
+   },
+   "benefit": {
+    "en": "A free lawyer and free court fees for every woman, whatever her income.",
+    "hi": "हर महिला के लिए मुफ़्त वकील और मुफ़्त कोर्ट फ़ीस, आय चाहे जो हो।",
+    "ur": "ہر عورت کے لیے مفت وکیل اور مفت کورٹ فیس، آمدنی چاہے جو ہو۔"
+   },
+   "who": {
+    "en": "All women and children.",
+    "hi": "सभी महिलाएँ और बच्चे।",
+    "ur": "تمام خواتین اور بچے۔"
+   },
+   "how": {
+    "en": "Call 15100 or visit the District Legal Services Authority.",
+    "hi": "15100 पर कॉल करें या ज़िला विधिक सेवा प्राधिकरण जाएँ।",
+    "ur": "15100 پر کال کریں یا ضلع لیگل سروسز اتھارٹی جائیں۔"
+   },
+   "link": "https://nalsa.gov.in",
+   "rural": null
+  },
+  {
+   "id": "mssc",
+   "cat": "money",
+   "ages": [
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "tags": [
+    "daughter"
+   ],
+   "status": "closed",
+   "name": {
+    "en": "Mahila Samman Savings Certificate",
+    "hi": "महिला सम्मान बचत प्रमाणपत्र",
+    "ur": "مہیلا سمان بچت سرٹیفکیٹ"
+   },
+   "benefit": {
+    "en": "Closed to new deposits since 31 March 2025. Existing accounts earn 7.5% until they mature.",
+    "hi": "31 मार्च 2025 से नई जमा बंद। मौजूदा खातों को परिपक्वता तक 7.5% मिलता है।",
+    "ur": "31 مارچ 2025 سے نئی جمع بند۔ موجودہ کھاتوں کو میچورٹی تک 7.5% ملتا ہے۔"
+   },
+   "who": {
+    "en": "Women who opened one before April 2025.",
+    "hi": "जिन महिलाओं ने अप्रैल 2025 से पहले खोला।",
+    "ur": "جن خواتین نے اپریل 2025 سے پہلے کھولا۔"
+   },
+   "how": {
+    "en": "Look at Sukanya Samriddhi or post office deposits instead.",
+    "hi": "इसके बजाय सुकन्या समृद्धि या डाकघर जमा देखें।",
+    "ur": "اس کے بجائے سکنیا سمردھی یا ڈاک خانے کی جمع دیکھیں۔"
+   },
+   "link": "https://www.indiapost.gov.in",
+   "rural": null
+  }
+ ]
+}

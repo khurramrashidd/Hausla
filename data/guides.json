@@ -1,0 +1,954 @@
+{
+ "checked": "21 December 2026",
+ "digital": [
+  {
+   "id": "sextortion",
+   "icon": "report",
+   "title": {
+    "en": "Someone is threatening to share my photos",
+    "hi": "कोई मेरी तस्वीरें फैलाने की धमकी दे रहा है",
+    "ur": "کوئی میری تصاویر پھیلانے کی دھمکی دے رہا ہے"
+   },
+   "steps": [
+    {
+     "en": "Do not pay and do not send more photos. Stop replying, but do not delete the chat.",
+     "hi": "पैसे न दें और और तस्वीरें न भेजें। जवाब देना बंद करें, पर चैट न मिटाएँ।",
+     "ur": "پیسے نہ دیں اور مزید تصاویر نہ بھیجیں۔ جواب دینا بند کریں، پر چیٹ نہ مٹائیں۔"
+    },
+    {
+     "en": "Take screenshots of the threats, the profile, the username and phone number.",
+     "hi": "धमकियों, प्रोफ़ाइल, यूज़रनेम और फ़ोन नंबर के स्क्रीनशॉट लें।",
+     "ur": "دھمکیوں، پروفائل، یوزر نیم اور فون نمبر کے اسکرین شاٹ لیں۔"
+    },
+    {
+     "en": "Report on cybercrime.gov.in or call 1930. Under 18: also call 1098 and tell an adult you trust.",
+     "hi": "cybercrime.gov.in पर शिकायत करें या 1930 पर कॉल करें। 18 से कम: 1098 पर भी कॉल करें और किसी भरोसेमंद बड़े को बताएँ।",
+     "ur": "cybercrime.gov.in پر شکایت کریں یا 1930 پر کال کریں۔ 18 سے کم: 1098 پر بھی کال کریں اور کسی بھروسے والے بڑے کو بتائیں۔"
+    },
+    {
+     "en": "Report the account on the app. Platforms must take intimate images down fast once you complain.",
+     "hi": "ऐप पर अकाउंट की शिकायत करें। शिकायत के बाद प्लेटफ़ॉर्म को निजी तस्वीरें जल्दी हटानी होती हैं।",
+     "ur": "ایپ پر اکاؤنٹ کی شکایت کریں۔ شکایت کے بعد پلیٹ فارم کو نجی تصاویر جلد ہٹانی ہوتی ہیں۔"
+    },
+    {
+     "en": "StopNCII.org can make a digital fingerprint of the image on your own phone, so big platforms block it. The image itself never leaves your phone.",
+     "hi": "StopNCII.org आपके अपने फ़ोन पर तस्वीर का डिजिटल फ़िंगरप्रिंट बनाता है, जिससे बड़े प्लेटफ़ॉर्म उसे रोकते हैं। तस्वीर ख़ुद आपके फ़ोन से बाहर नहीं जाती।",
+     "ur": "StopNCII.org آپ کے اپنے فون پر تصویر کا ڈیجیٹل فنگر پرنٹ بناتا ہے، جس سے بڑے پلیٹ فارم اسے روکتے ہیں۔ تصویر خود آپ کے فون سے باہر نہیں جاتی۔"
+    }
+   ]
+  },
+  {
+   "id": "deepfake",
+   "icon": "face_retouching_off",
+   "title": {
+    "en": "A fake or morphed picture or video of me is online",
+    "hi": "मेरी नक़ली या बदली हुई तस्वीर या वीडियो ऑनलाइन है",
+    "ur": "میری جعلی یا تبدیل شدہ تصویر یا ویڈیو آن لائن ہے"
+   },
+   "steps": [
+    {
+     "en": "Save the links and screenshots with the date and time.",
+     "hi": "लिंक और स्क्रीनशॉट तारीख़ और समय के साथ सहेजें।",
+     "ur": "لنک اور اسکرین شاٹ تاریخ اور وقت کے ساتھ محفوظ کریں۔"
+    },
+    {
+     "en": "Use the platform's report form and choose 'non-consensual intimate image' or 'impersonation'.",
+     "hi": "प्लेटफ़ॉर्म का शिकायत फ़ॉर्म इस्तेमाल करें और 'बिना सहमति निजी तस्वीर' या 'नकल' चुनें।",
+     "ur": "پلیٹ فارم کا شکایت فارم استعمال کریں اور 'بغیر اجازت نجی تصویر' یا 'نقالی' چنیں۔"
+    },
+    {
+     "en": "Report on cybercrime.gov.in or 1930. The law treats AI-made images the same as real ones.",
+     "hi": "cybercrime.gov.in या 1930 पर शिकायत करें। क़ानून AI से बनी तस्वीरों को असली जैसा ही मानता है।",
+     "ur": "cybercrime.gov.in یا 1930 پر شکایت کریں۔ قانون AI سے بنی تصاویر کو اصلی جیسا ہی مانتا ہے۔"
+    },
+    {
+     "en": "A One Stop Centre (call 181) can help you file the complaint and give counselling.",
+     "hi": "वन स्टॉप सेंटर (181 पर कॉल करें) शिकायत दर्ज कराने और काउंसलिंग में मदद कर सकता है।",
+     "ur": "ون اسٹاپ سینٹر (181 پر کال کریں) شکایت درج کرانے اور کاؤنسلنگ میں مدد کر سکتا ہے۔"
+    }
+   ]
+  },
+  {
+   "id": "stalking",
+   "icon": "visibility",
+   "title": {
+    "en": "Someone keeps messaging, following or watching me online",
+    "hi": "कोई लगातार संदेश भेजता है, पीछा करता है या ऑनलाइन नज़र रखता है",
+    "ur": "کوئی مسلسل پیغام بھیجتا ہے، پیچھا کرتا ہے یا آن لائن نظر رکھتا ہے"
+   },
+   "steps": [
+    {
+     "en": "Block and report the account. Make your profiles private.",
+     "hi": "अकाउंट ब्लॉक और रिपोर्ट करें। अपनी प्रोफ़ाइल प्राइवेट करें।",
+     "ur": "اکاؤنٹ بلاک اور رپورٹ کریں۔ اپنی پروفائل پرائیویٹ کریں۔"
+    },
+    {
+     "en": "Check for apps you did not install, and turn off location sharing you did not set up.",
+     "hi": "ऐसे ऐप देखें जो आपने इंस्टॉल नहीं किए, और ख़ुद न चालू की गई लोकेशन शेयरिंग बंद करें।",
+     "ur": "ایسی ایپس دیکھیں جو آپ نے انسٹال نہیں کیں، اور خود نہ چلائی گئی لوکیشن شیئرنگ بند کریں۔"
+    },
+    {
+     "en": "Change passwords and turn on two-step verification on email, WhatsApp and social media.",
+     "hi": "पासवर्ड बदलें और ईमेल, व्हाट्सऐप और सोशल मीडिया पर टू-स्टेप वेरिफ़िकेशन चालू करें।",
+     "ur": "پاس ورڈ بدلیں اور ای میل، واٹس ایپ اور سوشل میڈیا پر ٹو اسٹیپ ویریفکیشن چالو کریں۔"
+    },
+    {
+     "en": "Online stalking is a crime (BNS section 78). Report on cybercrime.gov.in, 1930 or at any police station.",
+     "hi": "ऑनलाइन पीछा करना अपराध है (BNS धारा 78)। cybercrime.gov.in, 1930 या किसी भी थाने में शिकायत करें।",
+     "ur": "آن لائن پیچھا کرنا جرم ہے (BNS دفعہ 78)۔ cybercrime.gov.in، 1930 یا کسی بھی تھانے میں شکایت کریں۔"
+    }
+   ]
+  },
+  {
+   "id": "hacked",
+   "icon": "lock_reset",
+   "title": {
+    "en": "My account was hacked",
+    "hi": "मेरा अकाउंट हैक हो गया",
+    "ur": "میرا اکاؤنٹ ہیک ہو گیا"
+   },
+   "steps": [
+    {
+     "en": "Use the app's 'forgot password' or 'hacked account' page from another phone if needed.",
+     "hi": "ज़रूरत हो तो दूसरे फ़ोन से ऐप का 'पासवर्ड भूल गए' या 'हैक हुआ अकाउंट' पेज इस्तेमाल करें।",
+     "ur": "ضرورت ہو تو دوسرے فون سے ایپ کا 'پاس ورڈ بھول گئے' یا 'ہیک اکاؤنٹ' صفحہ استعمال کریں۔"
+    },
+    {
+     "en": "Tell your contacts not to send money or codes to messages from your account.",
+     "hi": "अपने संपर्कों को बताएँ कि आपके अकाउंट से आए संदेशों पर पैसे या कोड न भेजें।",
+     "ur": "اپنے رابطوں کو بتائیں کہ آپ کے اکاؤنٹ سے آئے پیغامات پر پیسے یا کوڈ نہ بھیجیں۔"
+    },
+    {
+     "en": "Change the email password first, then the others, and turn on two-step verification.",
+     "hi": "पहले ईमेल का पासवर्ड बदलें, फिर बाक़ी, और टू-स्टेप वेरिफ़िकेशन चालू करें।",
+     "ur": "پہلے ای میل کا پاس ورڈ بدلیں، پھر باقی، اور ٹو اسٹیپ ویریفکیشن چالو کریں۔"
+    }
+   ]
+  },
+  {
+   "id": "fraud",
+   "icon": "payments",
+   "title": {
+    "en": "I lost money to a fraud or loan app",
+    "hi": "मैंने धोखे या लोन ऐप में पैसे गँवाए",
+    "ur": "میں نے دھوکے یا لون ایپ میں پیسے گنوائے"
+   },
+   "steps": [
+    {
+     "en": "Call 1930 at once. The first hours matter most for freezing the money.",
+     "hi": "तुरंत 1930 पर कॉल करें। पैसे रुकवाने के लिए पहले कुछ घंटे सबसे ज़रूरी हैं।",
+     "ur": "فوراً 1930 پر کال کریں۔ پیسے رکوانے کے لیے پہلے چند گھنٹے سب سے اہم ہیں۔"
+    },
+    {
+     "en": "Call your bank's helpline to block your card or UPI.",
+     "hi": "अपना कार्ड या UPI बंद करवाने के लिए बैंक की हेल्पलाइन पर कॉल करें।",
+     "ur": "اپنا کارڈ یا UPI بند کروانے کے لیے بینک کی ہیلپ لائن پر کال کریں۔"
+    },
+    {
+     "en": "Loan apps that threaten you or message your contacts are illegal. Report them; do not pay extra.",
+     "hi": "जो लोन ऐप धमकाते हैं या आपके संपर्कों को संदेश भेजते हैं वे ग़ैरक़ानूनी हैं। शिकायत करें; अतिरिक्त पैसे न दें।",
+     "ur": "جو لون ایپس دھمکاتی ہیں یا آپ کے رابطوں کو پیغام بھیجتی ہیں وہ غیر قانونی ہیں۔ شکایت کریں؛ اضافی پیسے نہ دیں۔"
+    }
+   ]
+  },
+  {
+   "id": "bullying",
+   "icon": "sentiment_dissatisfied",
+   "ages": "under18",
+   "title": {
+    "en": "I am being bullied online (for students)",
+    "hi": "मुझे ऑनलाइन परेशान किया जा रहा है (विद्यार्थियों के लिए)",
+    "ur": "مجھے آن لائن تنگ کیا جا رہا ہے (طلبہ کے لیے)"
+   },
+   "steps": [
+    {
+     "en": "Do not reply. Block, take screenshots and report the account.",
+     "hi": "जवाब न दें। ब्लॉक करें, स्क्रीनशॉट लें और अकाउंट की शिकायत करें।",
+     "ur": "جواب نہ دیں۔ بلاک کریں، اسکرین شاٹ لیں اور اکاؤنٹ کی شکایت کریں۔"
+    },
+    {
+     "en": "Tell a parent, teacher or school counsellor. You do not have to deal with it alone.",
+     "hi": "माता-पिता, शिक्षक या स्कूल काउंसलर को बताएँ। आपको अकेले इसका सामना नहीं करना है।",
+     "ur": "والدین، استاد یا اسکول کاؤنسلر کو بتائیں۔ آپ کو اکیلے اس کا سامنا نہیں کرنا۔"
+    },
+    {
+     "en": "If you feel very low, talk to Tele-MANAS 14416 or CHILDLINE 1098, any time.",
+     "hi": "अगर बहुत उदास लगे, तो कभी भी टेली-मानस 14416 या चाइल्डलाइन 1098 से बात करें।",
+     "ur": "اگر بہت اداس لگے تو کسی بھی وقت ٹیلی مانس 14416 یا چائلڈ لائن 1098 سے بات کریں۔"
+    }
+   ]
+  }
+ ],
+ "privacy": [
+  {
+   "en": "Turn on two-step verification on email, WhatsApp, Instagram and Facebook.",
+   "hi": "ईमेल, व्हाट्सऐप, इंस्टाग्राम और फ़ेसबुक पर टू-स्टेप वेरिफ़िकेशन चालू करें।",
+   "ur": "ای میل، واٹس ایپ، انسٹاگرام اور فیس بک پر ٹو اسٹیپ ویریفکیشن چالو کریں۔"
+  },
+  {
+   "en": "Use a screen lock that only you know. Do not share your phone PIN.",
+   "hi": "ऐसा स्क्रीन लॉक रखें जो सिर्फ़ आप जानती हों। फ़ोन का PIN किसी से शेयर न करें।",
+   "ur": "ایسا اسکرین لاک رکھیں جو صرف آپ جانتی ہوں۔ فون کا PIN کسی سے شیئر نہ کریں۔"
+  },
+  {
+   "en": "Check which apps can see your location, camera and microphone, and turn off what you do not need.",
+   "hi": "देखें कि कौन-से ऐप आपकी लोकेशन, कैमरा और माइक देख सकते हैं, और जो ज़रूरी न हो उसे बंद करें।",
+   "ur": "دیکھیں کون سی ایپس آپ کی لوکیشن، کیمرا اور مائیک دیکھ سکتی ہیں، اور جو ضروری نہ ہو اسے بند کریں۔"
+  },
+  {
+   "en": "Make social media profiles private, and hide your phone number and date of birth.",
+   "hi": "सोशल मीडिया प्रोफ़ाइल प्राइवेट करें, और अपना फ़ोन नंबर और जन्मतिथि छुपाएँ।",
+   "ur": "سوشل میڈیا پروفائل پرائیویٹ کریں، اور اپنا فون نمبر اور تاریخ پیدائش چھپائیں۔"
+  },
+  {
+   "en": "In WhatsApp settings, allow only your contacts to add you to groups.",
+   "hi": "व्हाट्सऐप सेटिंग में, सिर्फ़ अपने संपर्कों को ग्रुप में जोड़ने दें।",
+   "ur": "واٹس ایپ سیٹنگز میں، صرف اپنے رابطوں کو گروپ میں شامل کرنے دیں۔"
+  },
+  {
+   "en": "Never share OTPs, UPI PINs or card numbers. No bank or government office asks for them.",
+   "hi": "OTP, UPI PIN या कार्ड नंबर कभी शेयर न करें। कोई बैंक या सरकारी दफ़्तर इन्हें नहीं माँगता।",
+   "ur": "OTP، UPI PIN یا کارڈ نمبر کبھی شیئر نہ کریں۔ کوئی بینک یا سرکاری دفتر انہیں نہیں مانگتا۔"
+  },
+  {
+   "en": "Look at the list of devices logged in to your Google or WhatsApp account and log out any you do not know.",
+   "hi": "अपने Google या व्हाट्सऐप अकाउंट में लॉग-इन डिवाइस की सूची देखें और अनजान डिवाइस लॉग-आउट करें।",
+   "ur": "اپنے Google یا واٹس ایپ اکاؤنٹ میں لاگ ان ڈیوائسز کی فہرست دیکھیں اور انجان ڈیوائس لاگ آؤٹ کریں۔"
+  },
+  {
+   "en": "Think before sending private photos: once sent, you cannot control them.",
+   "hi": "निजी तस्वीरें भेजने से पहले सोचें: एक बार भेजने के बाद आप उन्हें नियंत्रित नहीं कर सकतीं।",
+   "ur": "نجی تصاویر بھیجنے سے پہلے سوچیں: ایک بار بھیجنے کے بعد آپ انہیں کنٹرول نہیں کر سکتیں۔"
+  }
+ ],
+ "signs": [
+  {
+   "en": "Checks your phone, controls who you meet, or stops you seeing family and friends",
+   "hi": "आपका फ़ोन जाँचता है, तय करता है आप किससे मिलें, या परिवार और दोस्तों से मिलने से रोकता है",
+   "ur": "آپ کا فون چیک کرتا ہے، طے کرتا ہے آپ کس سے ملیں، یا خاندان اور دوستوں سے ملنے سے روکتا ہے"
+  },
+  {
+   "en": "Takes your salary or keeps all the money, so you have to ask for everything",
+   "hi": "आपकी तनख़्वाह ले लेता है या सारे पैसे रखता है, ताकि आपको हर चीज़ माँगनी पड़े",
+   "ur": "آپ کی تنخواہ لے لیتا ہے یا سارے پیسے رکھتا ہے، تاکہ آپ کو ہر چیز مانگنی پڑے"
+  },
+  {
+   "en": "Insults you, threatens you or your children, or makes you afraid of his anger",
+   "hi": "आपका अपमान करता है, आपको या बच्चों को धमकाता है, या आप उसके ग़ुस्से से डरती हैं",
+   "ur": "آپ کی توہین کرتا ہے، آپ کو یا بچوں کو دھمکاتا ہے، یا آپ اس کے غصے سے ڈرتی ہیں"
+  },
+  {
+   "en": "Pushes, slaps, hits or forces sex",
+   "hi": "धक्का देता है, थप्पड़ मारता है, मारता है या ज़बरदस्ती संबंध बनाता है",
+   "ur": "دھکا دیتا ہے، تھپڑ مارتا ہے، مارتا ہے یا زبردستی تعلق بناتا ہے"
+  },
+  {
+   "en": "Blames you for his behaviour and says nobody will believe you",
+   "hi": "अपने व्यवहार के लिए आपको दोष देता है और कहता है कोई आपकी बात नहीं मानेगा",
+   "ur": "اپنے رویے کے لیے آپ کو قصوروار ٹھہراتا ہے اور کہتا ہے کوئی آپ کی بات نہیں مانے گا"
+  }
+ ],
+ "safety_plan": [
+  {
+   "en": "Save 112, 181 and a trusted person's number under ordinary names in your phone.",
+   "hi": "112, 181 और किसी भरोसेमंद व्यक्ति का नंबर फ़ोन में साधारण नामों से सहेजें।",
+   "ur": "112، 181 اور کسی بھروسے والے شخص کا نمبر فون میں عام ناموں سے محفوظ کریں۔"
+  },
+  {
+   "en": "Agree a code word with a friend or neighbour that means 'call the police'.",
+   "hi": "किसी दोस्त या पड़ोसी के साथ एक कोड शब्द तय करें जिसका मतलब हो 'पुलिस बुलाओ'।",
+   "ur": "کسی دوست یا پڑوسی کے ساتھ ایک کوڈ لفظ طے کریں جس کا مطلب ہو 'پولیس بلاؤ'۔"
+  },
+  {
+   "en": "Keep copies of Aadhaar, ration card, bank passbook, children's papers and some money with someone you trust, or in an email only you can open.",
+   "hi": "आधार, राशन कार्ड, बैंक पासबुक, बच्चों के काग़ज़ और कुछ पैसे किसी भरोसेमंद के पास, या ऐसे ईमेल में रखें जिसे सिर्फ़ आप खोल सकें।",
+   "ur": "آدھار، راشن کارڈ، بینک پاس بک، بچوں کے کاغذات اور کچھ پیسے کسی بھروسے والے کے پاس، یا ایسی ای میل میں رکھیں جسے صرف آپ کھول سکیں۔"
+  },
+  {
+   "en": "Know the safest way out of your home and the nearest safe place: a neighbour, a temple or mosque, a shop, the police station.",
+   "hi": "घर से निकलने का सबसे सुरक्षित रास्ता और सबसे नज़दीकी सुरक्षित जगह जानें: पड़ोसी, मंदिर या मस्जिद, दुकान, थाना।",
+   "ur": "گھر سے نکلنے کا سب سے محفوظ راستہ اور قریب ترین محفوظ جگہ جانیں: پڑوسی، مندر یا مسجد، دکان، تھانہ۔"
+  },
+  {
+   "en": "During an argument, stay away from the kitchen and rooms with one door or with weapons.",
+   "hi": "झगड़े के दौरान रसोई और एक दरवाज़े वाले या हथियार वाले कमरों से दूर रहें।",
+   "ur": "جھگڑے کے دوران باورچی خانے اور ایک دروازے والے یا ہتھیار والے کمروں سے دور رہیں۔"
+  },
+  {
+   "en": "Keep a small bag ready with medicines, a phone charger, keys and a change of clothes.",
+   "hi": "दवाइयों, फ़ोन चार्जर, चाबियों और एक जोड़ी कपड़ों के साथ एक छोटा बैग तैयार रखें।",
+   "ur": "دوائیوں، فون چارجر، چابیوں اور ایک جوڑا کپڑوں کے ساتھ ایک چھوٹا بیگ تیار رکھیں۔"
+  },
+  {
+   "en": "Teach your children how to call 112 and where to go if they are scared.",
+   "hi": "अपने बच्चों को सिखाएँ कि 112 पर कैसे कॉल करें और डर लगे तो कहाँ जाएँ।",
+   "ur": "اپنے بچوں کو سکھائیں کہ 112 پر کیسے کال کریں اور ڈر لگے تو کہاں جائیں۔"
+  }
+ ],
+ "help_friend": [
+  {
+   "en": "Listen without judging, and believe her.",
+   "hi": "बिना फ़ैसला सुनाए सुनें, और उस पर भरोसा करें।",
+   "ur": "بغیر فیصلہ سنائے سنیں، اور اس پر بھروسہ کریں۔"
+  },
+  {
+   "en": "Do not push her to leave; it is her decision and leaving can be the most dangerous time.",
+   "hi": "उसे छोड़ने के लिए मजबूर न करें; यह उसका फ़ैसला है और छोड़ने का समय सबसे ख़तरनाक हो सकता है।",
+   "ur": "اسے چھوڑنے پر مجبور نہ کریں؛ یہ اس کا فیصلہ ہے اور چھوڑنے کا وقت سب سے خطرناک ہو سکتا ہے۔"
+  },
+  {
+   "en": "Share 181 and the One Stop Centre, and offer to go with her.",
+   "hi": "181 और वन स्टॉप सेंटर की जानकारी दें, और साथ चलने की पेशकश करें।",
+   "ur": "181 اور ون اسٹاپ سینٹر کی معلومات دیں، اور ساتھ چلنے کی پیشکش کریں۔"
+  },
+  {
+   "en": "If you see violence happening, call 112.",
+   "hi": "अगर हिंसा होते देखें, तो 112 पर कॉल करें।",
+   "ur": "اگر تشدد ہوتے دیکھیں تو 112 پر کال کریں۔"
+  }
+ ],
+ "travel": [
+  {
+   "en": "Share your trip (vehicle number, route, time) with someone you trust before you leave.",
+   "hi": "निकलने से पहले अपनी यात्रा (गाड़ी नंबर, रास्ता, समय) किसी भरोसेमंद के साथ शेयर करें।",
+   "ur": "نکلنے سے پہلے اپنا سفر (گاڑی نمبر، راستہ، وقت) کسی بھروسے والے کے ساتھ شیئر کریں۔"
+  },
+  {
+   "en": "In a cab, check that the number plate and driver match the app, and sit in the back.",
+   "hi": "कैब में, नंबर प्लेट और ड्राइवर ऐप से मिलान करें, और पीछे बैठें।",
+   "ur": "کیب میں، نمبر پلیٹ اور ڈرائیور ایپ سے ملائیں، اور پیچھے بیٹھیں۔"
+  },
+  {
+   "en": "Use the ride app's SOS and share-trip buttons. Install the 112 India app for an SOS button.",
+   "hi": "राइड ऐप के SOS और ट्रिप-शेयर बटन इस्तेमाल करें। SOS बटन के लिए 112 इंडिया ऐप इंस्टॉल करें।",
+   "ur": "رائیڈ ایپ کے SOS اور ٹرپ شیئر بٹن استعمال کریں۔ SOS بٹن کے لیے 112 انڈیا ایپ انسٹال کریں۔"
+  },
+  {
+   "en": "Keep your phone charged and some cash for an emergency auto or call.",
+   "hi": "फ़ोन चार्ज रखें और आपातकालीन ऑटो या कॉल के लिए कुछ नक़द रखें।",
+   "ur": "فون چارج رکھیں اور ہنگامی آٹو یا کال کے لیے کچھ نقد رکھیں۔"
+  },
+  {
+   "en": "On trains, the Railway helpline is 139. Women's coaches and Meri Saheli teams help women travelling alone.",
+   "hi": "ट्रेन में रेलवे हेल्पलाइन 139 है। महिला डिब्बे और मेरी सहेली टीमें अकेले यात्रा करने वाली महिलाओं की मदद करती हैं।",
+   "ur": "ٹرین میں ریلوے ہیلپ لائن 139 ہے۔ خواتین کے ڈبے اور میری سہیلی ٹیمیں اکیلے سفر کرنے والی خواتین کی مدد کرتی ہیں۔"
+  },
+  {
+   "en": "Trust your feeling. If something feels wrong, move to a crowded, lit place and call someone.",
+   "hi": "अपनी भावना पर भरोसा करें। कुछ ग़लत लगे तो भीड़ वाली, रोशनी वाली जगह जाएँ और किसी को कॉल करें।",
+   "ur": "اپنے احساس پر بھروسہ کریں۔ کچھ غلط لگے تو بھیڑ والی، روشنی والی جگہ جائیں اور کسی کو کال کریں۔"
+  }
+ ],
+ "self_defence": [
+  {
+   "en": "Awareness first: keep your head up and earphones out in lonely places.",
+   "hi": "सबसे पहले सतर्कता: सुनसान जगहों पर सिर ऊपर रखें और ईयरफ़ोन निकाल दें।",
+   "ur": "سب سے پہلے ہوشیاری: سنسان جگہوں پر سر اوپر رکھیں اور ایئر فون نکال دیں۔"
+  },
+  {
+   "en": "Use your voice: shout clearly, 'Back off!' or 'Help! Call the police!' Noise brings help.",
+   "hi": "आवाज़ का इस्तेमाल करें: साफ़ चिल्लाएँ, 'पीछे हटो!' या 'बचाओ! पुलिस बुलाओ!' शोर से मदद आती है।",
+   "ur": "آواز کا استعمال کریں: صاف چلائیں، 'پیچھے ہٹو!' یا 'بچاؤ! پولیس بلاؤ!' شور سے مدد آتی ہے۔"
+  },
+  {
+   "en": "Your goal is to get away, not to fight. Break free and run to people.",
+   "hi": "आपका लक्ष्य बचकर निकलना है, लड़ना नहीं। छुड़ाएँ और लोगों की ओर भागें।",
+   "ur": "آپ کا مقصد بچ کر نکلنا ہے، لڑنا نہیں۔ چھڑائیں اور لوگوں کی طرف بھاگیں۔"
+  },
+  {
+   "en": "If grabbed by the wrist, twist towards the attacker's thumb, where the grip is weakest.",
+   "hi": "कलाई पकड़ी जाए तो हमलावर के अंगूठे की ओर घुमाएँ, जहाँ पकड़ सबसे कमज़ोर होती है।",
+   "ur": "کلائی پکڑی جائے تو حملہ آور کے انگوٹھے کی طرف گھمائیں، جہاں گرفت سب سے کمزور ہوتی ہے۔"
+  },
+  {
+   "en": "The law allows you to defend yourself with reasonable force (right of private defence).",
+   "hi": "क़ानून आपको उचित बल से अपना बचाव करने की अनुमति देता है (निजी रक्षा का अधिकार)।",
+   "ur": "قانون آپ کو مناسب طاقت سے اپنا بچاؤ کرنے کی اجازت دیتا ہے (نجی دفاع کا حق)۔"
+  },
+  {
+   "en": "Many state police forces run free self-defence classes for women and girls. Ask your local police station or school.",
+   "hi": "कई राज्यों की पुलिस महिलाओं और लड़कियों के लिए मुफ़्त आत्मरक्षा कक्षाएँ चलाती है। अपने थाने या स्कूल से पूछें।",
+   "ur": "کئی ریاستوں کی پولیس خواتین اور لڑکیوں کے لیے مفت دفاعی کلاسیں چلاتی ہے۔ اپنے تھانے یا اسکول سے پوچھیں۔"
+  }
+ ],
+ "scams": [
+  {
+   "en": "'Your account will be blocked, share the OTP' calls: banks never ask for OTPs.",
+   "hi": "'आपका खाता बंद हो जाएगा, OTP बताएँ' वाली कॉल: बैंक कभी OTP नहीं माँगते।",
+   "ur": "'آپ کا کھاتہ بند ہو جائے گا، OTP بتائیں' والی کالیں: بینک کبھی OTP نہیں مانگتے۔"
+  },
+  {
+   "en": "'Digital arrest' video calls from fake police or CBI: no real officer arrests anyone on a video call. Hang up and call 1930.",
+   "hi": "नक़ली पुलिस या CBI की 'डिजिटल अरेस्ट' वीडियो कॉल: कोई असली अधिकारी वीडियो कॉल पर गिरफ़्तार नहीं करता। फ़ोन काटें और 1930 पर कॉल करें।",
+   "ur": "جعلی پولیس یا CBI کی 'ڈیجیٹل اریسٹ' ویڈیو کالیں: کوئی اصلی افسر ویڈیو کال پر گرفتار نہیں کرتا۔ فون کاٹیں اور 1930 پر کال کریں۔"
+  },
+  {
+   "en": "Work-from-home jobs that ask you to pay a fee or 'like videos for money'.",
+   "hi": "घर से काम वाली नौकरियाँ जो फ़ीस माँगें या 'वीडियो लाइक करके पैसे' का वादा करें।",
+   "ur": "گھر سے کام والی نوکریاں جو فیس مانگیں یا 'ویڈیو لائک کر کے پیسے' کا وعدہ کریں۔"
+  },
+  {
+   "en": "Schemes that promise to double money, and 'free' government scheme forms sold by agents.",
+   "hi": "पैसे दोगुने करने का वादा करने वाली योजनाएँ, और एजेंटों द्वारा बेचे जाने वाले 'मुफ़्त' सरकारी योजना फ़ॉर्म।",
+   "ur": "پیسے دوگنے کرنے کا وعدہ کرنے والی اسکیمیں، اور ایجنٹوں کے بیچے جانے والے 'مفت' سرکاری اسکیم فارم۔"
+  },
+  {
+   "en": "You never need a UPI PIN to receive money. A 'collect request' asking for your PIN is a trap.",
+   "hi": "पैसे पाने के लिए UPI PIN कभी नहीं चाहिए। PIN माँगने वाला 'कलेक्ट रिक्वेस्ट' जाल है।",
+   "ur": "پیسے لینے کے لیے UPI PIN کبھی نہیں چاہیے۔ PIN مانگنے والی 'کلیکٹ ریکویسٹ' جال ہے۔"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "en": "You need a UPI PIN to receive money.",
+    "hi": "पैसे पाने के लिए UPI PIN चाहिए।",
+    "ur": "پیسے لینے کے لیے UPI PIN چاہیے۔"
+   },
+   "a": false,
+   "why": {
+    "en": "A PIN is only for sending money. Anyone asking for it to 'receive' is a fraudster.",
+    "hi": "PIN सिर्फ़ पैसे भेजने के लिए है। 'पाने' के लिए माँगने वाला धोखेबाज़ है।",
+    "ur": "PIN صرف پیسے بھیجنے کے لیے ہے۔ 'لینے' کے لیے مانگنے والا دھوکے باز ہے۔"
+   }
+  },
+  {
+   "q": {
+    "en": "Bank deposits are insured up to ₹5 lakh per person per bank.",
+    "hi": "बैंक जमा प्रति व्यक्ति प्रति बैंक ₹5 लाख तक बीमित हैं।",
+    "ur": "بینک جمع فی شخص فی بینک ₹5 لاکھ تک بیمہ شدہ ہے۔"
+   },
+   "a": true,
+   "why": {
+    "en": "DICGC insures savings, fixed deposits and current accounts up to ₹5 lakh together, per bank.",
+    "hi": "DICGC बचत, FD और चालू खातों को मिलाकर प्रति बैंक ₹5 लाख तक बीमा देता है।",
+    "ur": "DICGC بچت، FD اور کرنٹ کھاتوں کو ملا کر فی بینک ₹5 لاکھ تک بیمہ دیتا ہے۔"
+   }
+  },
+  {
+   "q": {
+    "en": "Compound interest means you also earn interest on earlier interest.",
+    "hi": "चक्रवृद्धि ब्याज का मतलब है पहले मिले ब्याज पर भी ब्याज मिलता है।",
+    "ur": "مرکب سود کا مطلب ہے پہلے ملے سود پر بھی سود ملتا ہے۔"
+   },
+   "a": true,
+   "why": {
+    "en": "That is why starting to save early, even small amounts, grows a lot over the years.",
+    "hi": "इसीलिए जल्दी बचत शुरू करना, छोटी रक़म भी, सालों में बहुत बढ़ जाती है।",
+    "ur": "اسی لیے جلدی بچت شروع کرنا، چھوٹی رقم بھی، سالوں میں بہت بڑھ جاتی ہے۔"
+   }
+  },
+  {
+   "q": {
+    "en": "An emergency fund should cover about 3 to 6 months of expenses.",
+    "hi": "आपातकालीन फ़ंड लगभग 3 से 6 महीने के ख़र्च जितना होना चाहिए।",
+    "ur": "ہنگامی فنڈ تقریباً 3 سے 6 مہینے کے خرچ جتنا ہونا چاہیے۔"
+   },
+   "a": true,
+   "why": {
+    "en": "It protects you from borrowing at high interest when something goes wrong.",
+    "hi": "कुछ ग़लत होने पर यह आपको ऊँचे ब्याज पर उधार लेने से बचाता है।",
+    "ur": "کچھ غلط ہونے پر یہ آپ کو اونچے سود پر ادھار لینے سے بچاتا ہے۔"
+   }
+  },
+  {
+   "q": {
+    "en": "A Mudra loan always needs land or gold as security.",
+    "hi": "मुद्रा लोन के लिए हमेशा ज़मीन या सोना गारंटी में चाहिए।",
+    "ur": "مدرا لون کے لیے ہمیشہ زمین یا سونا ضمانت میں چاہیے۔"
+   },
+   "a": false,
+   "why": {
+    "en": "Mudra loans up to ₹20 lakh are collateral-free.",
+    "hi": "₹20 लाख तक के मुद्रा लोन बिना गारंटी के हैं।",
+    "ur": "₹20 لاکھ تک کے مدرا لون بغیر ضمانت کے ہیں۔"
+   }
+  },
+  {
+   "q": {
+    "en": "Keeping your own bank account in your name gives you more control over your money.",
+    "hi": "अपने नाम पर अपना बैंक खाता होने से आपके पैसों पर ज़्यादा नियंत्रण मिलता है।",
+    "ur": "اپنے نام پر اپنا بینک کھاتہ ہونے سے آپ کے پیسوں پر زیادہ کنٹرول ملتا ہے۔"
+   },
+   "a": true,
+   "why": {
+    "en": "Jan Dhan accounts are free and have no minimum balance.",
+    "hi": "जन धन खाते मुफ़्त हैं और उनमें न्यूनतम बैलेंस नहीं चाहिए।",
+    "ur": "جن دھن کھاتے مفت ہیں اور ان میں کم از کم بیلنس نہیں چاہیے۔"
+   }
+  }
+ ],
+ "budget_cats": [
+  "food",
+  "rent",
+  "transport",
+  "school",
+  "health",
+  "phone",
+  "loans",
+  "savings",
+  "other"
+ ],
+ "shg_steps": [
+  {
+   "en": "Gather 10 to 20 women from similar backgrounds in your village or area.",
+   "hi": "अपने गाँव या इलाक़े की मिलती-जुलती पृष्ठभूमि की 10 से 20 महिलाओं को इकट्ठा करें।",
+   "ur": "اپنے گاؤں یا علاقے کی ملتے جلتے پس منظر کی 10 سے 20 خواتین کو جمع کریں۔"
+  },
+  {
+   "en": "Agree a name, a meeting day and a fixed small saving each week or month.",
+   "hi": "एक नाम, मीटिंग का दिन और हर हफ़्ते या महीने की तय छोटी बचत तय करें।",
+   "ur": "ایک نام، میٹنگ کا دن اور ہر ہفتے یا مہینے کی طے شدہ چھوٹی بچت طے کریں۔"
+  },
+  {
+   "en": "Choose a leader, a secretary and a treasurer, and keep a simple register of savings and loans.",
+   "hi": "एक प्रमुख, सचिव और कोषाध्यक्ष चुनें, और बचत और ऋण का सरल रजिस्टर रखें।",
+   "ur": "ایک سربراہ، سیکرٹری اور خزانچی چنیں، اور بچت اور قرض کا سادہ رجسٹر رکھیں۔"
+  },
+  {
+   "en": "Open a group savings account at a bank. Contact the State Rural Livelihood Mission block office to join DAY-NRLM.",
+   "hi": "बैंक में समूह बचत खाता खोलें। DAY-NRLM से जुड़ने के लिए राज्य ग्रामीण आजीविका मिशन के ब्लॉक कार्यालय से संपर्क करें।",
+   "ur": "بینک میں گروپ بچت کھاتہ کھولیں۔ DAY-NRLM سے جڑنے کے لیے ریاستی دیہی روزگار مشن کے بلاک دفتر سے رابطہ کریں۔"
+  },
+  {
+   "en": "After regular savings and meetings (usually about six months), the group can get a revolving fund and then bank loans without collateral.",
+   "hi": "नियमित बचत और मीटिंग के बाद (आमतौर पर लगभग छह महीने), समूह को रिवॉल्विंग फ़ंड और फिर बिना गारंटी बैंक ऋण मिल सकता है।",
+   "ur": "باقاعدہ بچت اور میٹنگوں کے بعد (عام طور پر تقریباً چھ مہینے)، گروپ کو ریوالونگ فنڈ اور پھر بغیر ضمانت بینک قرض مل سکتا ہے۔"
+  },
+  {
+   "en": "Lend to members at fair interest, repay on time, and start group businesses such as food processing, tailoring or dairy.",
+   "hi": "सदस्यों को उचित ब्याज पर उधार दें, समय पर चुकाएँ, और खाद्य प्रसंस्करण, सिलाई या डेयरी जैसे समूह व्यवसाय शुरू करें।",
+   "ur": "ارکان کو مناسب سود پر ادھار دیں، وقت پر ادا کریں، اور فوڈ پروسیسنگ، سلائی یا ڈیری جیسے گروپ کاروبار شروع کریں۔"
+  }
+ ],
+ "wellness": [
+  {
+   "id": "periods",
+   "ages": [
+    "13-17",
+    "18-25",
+    "26-59"
+   ],
+   "icon": "water_drop",
+   "title": {
+    "en": "Periods",
+    "hi": "माहवारी",
+    "ur": "ماہواری"
+   },
+   "points": [
+    {
+     "en": "A cycle of 21 to 35 days is normal; in the first years after periods start it can be irregular.",
+     "hi": "21 से 35 दिन का चक्र सामान्य है; माहवारी शुरू होने के शुरुआती सालों में यह अनियमित हो सकता है।",
+     "ur": "21 سے 35 دن کا چکر معمول ہے؛ ماہواری شروع ہونے کے ابتدائی سالوں میں یہ بے قاعدہ ہو سکتا ہے۔"
+    },
+    {
+     "en": "Change a pad every 4 to 6 hours, or a cloth more often, and dry cloth pads in the sun.",
+     "hi": "हर 4 से 6 घंटे में पैड बदलें, या कपड़ा और जल्दी, और कपड़े के पैड धूप में सुखाएँ।",
+     "ur": "ہر 4 سے 6 گھنٹے میں پیڈ بدلیں، یا کپڑا جلدی جلدی، اور کپڑے کے پیڈ دھوپ میں سکھائیں۔"
+    },
+    {
+     "en": "See a doctor for very heavy bleeding, periods longer than 7 days, missed periods, or pain that stops you from daily life.",
+     "hi": "बहुत ज़्यादा ख़ून, 7 दिन से लंबी माहवारी, माहवारी न आना, या रोज़ के काम रोकने वाले दर्द पर डॉक्टर को दिखाएँ।",
+     "ur": "بہت زیادہ خون، 7 دن سے لمبی ماہواری، ماہواری نہ آنا، یا روزمرہ کام روکنے والے درد پر ڈاکٹر کو دکھائیں۔"
+    },
+    {
+     "en": "Periods are normal and healthy. There is nothing impure about them.",
+     "hi": "माहवारी सामान्य और स्वस्थ है। इसमें कुछ भी अपवित्र नहीं।",
+     "ur": "ماہواری معمول اور صحت مند ہے۔ اس میں کچھ بھی ناپاک نہیں۔"
+    }
+   ]
+  },
+  {
+   "id": "anaemia",
+   "ages": [
+    "13-17",
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "icon": "restaurant",
+   "title": {
+    "en": "Food and anaemia",
+    "hi": "भोजन और ख़ून की कमी",
+    "ur": "خوراک اور خون کی کمی"
+   },
+   "points": [
+    {
+     "en": "Many Indian women and girls have anaemia (low iron). Signs: tiredness, pale skin, breathlessness.",
+     "hi": "कई भारतीय महिलाओं और लड़कियों में ख़ून की कमी (आयरन कम) होती है। लक्षण: थकान, पीली त्वचा, साँस फूलना।",
+     "ur": "کئی بھارتی خواتین اور لڑکیوں میں خون کی کمی (آئرن کم) ہوتی ہے۔ علامات: تھکان، پیلی جلد، سانس پھولنا۔"
+    },
+    {
+     "en": "Eat green leafy vegetables, pulses, jaggery, eggs or meat if you eat them, with lemon or amla to absorb iron.",
+     "hi": "हरी पत्तेदार सब्ज़ियाँ, दालें, गुड़, अंडे या मांस (अगर खाती हों) खाएँ, आयरन सोखने के लिए नींबू या आँवले के साथ।",
+     "ur": "ہری پتے والی سبزیاں، دالیں، گڑ، انڈے یا گوشت (اگر کھاتی ہوں) کھائیں، آئرن جذب کرنے کے لیے لیموں یا آملے کے ساتھ۔"
+    },
+    {
+     "en": "Avoid tea right after meals; it blocks iron.",
+     "hi": "खाने के तुरंत बाद चाय न पिएँ; यह आयरन रोकती है।",
+     "ur": "کھانے کے فوراً بعد چائے نہ پئیں؛ یہ آئرن روکتی ہے۔"
+    },
+    {
+     "en": "Free iron tablets are given in schools and at health centres; ask a health worker before taking any.",
+     "hi": "स्कूलों और स्वास्थ्य केंद्रों में मुफ़्त आयरन की गोलियाँ दी जाती हैं; लेने से पहले स्वास्थ्य कार्यकर्ता से पूछें।",
+     "ur": "اسکولوں اور صحت مراکز میں مفت آئرن کی گولیاں دی جاتی ہیں؛ لینے سے پہلے ہیلتھ ورکر سے پوچھیں۔"
+    }
+   ]
+  },
+  {
+   "id": "pregnancy",
+   "ages": [
+    "18-25",
+    "26-59"
+   ],
+   "icon": "pregnant_woman",
+   "title": {
+    "en": "Pregnancy",
+    "hi": "गर्भावस्था",
+    "ur": "حمل"
+   },
+   "points": [
+    {
+     "en": "Register at the health centre early and get at least four check-ups. They are free at government hospitals.",
+     "hi": "स्वास्थ्य केंद्र में जल्दी पंजीकरण कराएँ और कम से कम चार जाँचें कराएँ। सरकारी अस्पतालों में ये मुफ़्त हैं।",
+     "ur": "صحت مرکز میں جلدی رجسٹریشن کرائیں اور کم از کم چار چیک اپ کرائیں۔ سرکاری اسپتالوں میں یہ مفت ہیں۔"
+    },
+    {
+     "en": "Go to hospital at once for bleeding, severe headache, blurred vision, swelling of face or hands, fits, or the baby moving less.",
+     "hi": "ख़ून आना, तेज़ सिरदर्द, धुंधला दिखना, चेहरे या हाथों में सूजन, दौरे, या बच्चे की हलचल कम होने पर तुरंत अस्पताल जाएँ।",
+     "ur": "خون آنا، شدید سر درد، دھندلا دکھنا، چہرے یا ہاتھوں میں سوجن، دورے، یا بچے کی حرکت کم ہونے پر فوراً اسپتال جائیں۔"
+    },
+    {
+     "en": "SehatDost has a pregnancy planner with check-up dates and danger signs.",
+     "hi": "सेहतदोस्त में जाँच की तारीख़ों और ख़तरे के लक्षणों के साथ गर्भावस्था प्लानर है।",
+     "ur": "صحت دوست میں چیک اپ کی تاریخوں اور خطرے کی علامات کے ساتھ حمل پلانر ہے۔"
+    }
+   ]
+  },
+  {
+   "id": "mind",
+   "ages": [
+    "13-17",
+    "18-25",
+    "26-59",
+    "60+"
+   ],
+   "icon": "psychology",
+   "title": {
+    "en": "Mind and feelings",
+    "hi": "मन और भावनाएँ",
+    "ur": "ذہن اور جذبات"
+   },
+   "points": [
+    {
+     "en": "Feeling sad, tired, worried or alone for more than two weeks is a sign to talk to someone.",
+     "hi": "दो हफ़्ते से ज़्यादा उदास, थका हुआ, चिंतित या अकेला महसूस होना किसी से बात करने का संकेत है।",
+     "ur": "دو ہفتے سے زیادہ اداس، تھکا ہوا، فکرمند یا اکیلا محسوس ہونا کسی سے بات کرنے کی علامت ہے۔"
+    },
+    {
+     "en": "Tele-MANAS 14416 gives free, private counselling any time, in many languages.",
+     "hi": "टेली-मानस 14416 कभी भी, कई भाषाओं में मुफ़्त, निजी काउंसलिंग देता है।",
+     "ur": "ٹیلی مانس 14416 کسی بھی وقت، کئی زبانوں میں مفت، نجی کاؤنسلنگ دیتا ہے۔"
+    },
+    {
+     "en": "After childbirth, low mood that lasts is common and treatable. Tell your doctor.",
+     "hi": "प्रसव के बाद लंबे समय तक उदासी आम है और इलाज हो सकता है। अपने डॉक्टर को बताएँ।",
+     "ur": "زچگی کے بعد لمبے عرصے تک اداسی عام ہے اور علاج ہو سکتا ہے۔ اپنے ڈاکٹر کو بتائیں۔"
+    },
+    {
+     "en": "Sleep, daylight, movement and talking to a friend all help.",
+     "hi": "नींद, धूप, चलना-फिरना और किसी दोस्त से बात करना, सब मदद करते हैं।",
+     "ur": "نیند، دھوپ، چلنا پھرنا اور کسی دوست سے بات کرنا، سب مدد کرتے ہیں۔"
+    }
+   ]
+  },
+  {
+   "id": "screening",
+   "ages": [
+    "26-59",
+    "60+"
+   ],
+   "icon": "health_and_safety",
+   "title": {
+    "en": "Check-ups that save lives",
+    "hi": "जान बचाने वाली जाँचें",
+    "ur": "جان بچانے والی جانچیں"
+   },
+   "points": [
+    {
+     "en": "From age 30, free screening for blood pressure, diabetes and breast, cervical and mouth cancer is offered at government health centres.",
+     "hi": "30 साल की उम्र से सरकारी स्वास्थ्य केंद्रों पर ब्लड प्रेशर, डायबिटीज़ और स्तन, गर्भाशय-ग्रीवा और मुँह के कैंसर की मुफ़्त जाँच होती है।",
+     "ur": "30 سال کی عمر سے سرکاری صحت مراکز پر بلڈ پریشر، ذیابیطس اور چھاتی، رحم کی گردن اور منہ کے کینسر کی مفت جانچ ہوتی ہے۔"
+    },
+    {
+     "en": "Check your breasts every month for lumps or changes and see a doctor if you notice any.",
+     "hi": "हर महीने स्तनों में गाँठ या बदलाव जाँचें और कुछ दिखे तो डॉक्टर को दिखाएँ।",
+     "ur": "ہر مہینے چھاتی میں گانٹھ یا تبدیلی جانچیں اور کچھ دکھے تو ڈاکٹر کو دکھائیں۔"
+    },
+    {
+     "en": "The HPV vaccine protects girls from cervical cancer; ask your doctor about it.",
+     "hi": "HPV टीका लड़कियों को गर्भाशय-ग्रीवा के कैंसर से बचाता है; अपने डॉक्टर से पूछें।",
+     "ur": "HPV ویکسین لڑکیوں کو رحم کی گردن کے کینسر سے بچاتی ہے؛ اپنے ڈاکٹر سے پوچھیں۔"
+    }
+   ]
+  },
+  {
+   "id": "menopause",
+   "ages": [
+    "26-59",
+    "60+"
+   ],
+   "icon": "spa",
+   "title": {
+    "en": "Menopause and later life",
+    "hi": "रजोनिवृत्ति और बाद का जीवन",
+    "ur": "سن یاس اور بعد کی زندگی"
+   },
+   "points": [
+    {
+     "en": "Periods usually stop between 45 and 55. Hot flushes, poor sleep and mood changes are common and can be helped.",
+     "hi": "माहवारी आमतौर पर 45 से 55 के बीच बंद होती है। गर्मी लगना, ख़राब नींद और मूड बदलना आम हैं और इनमें मदद मिल सकती है।",
+     "ur": "ماہواری عام طور پر 45 سے 55 کے درمیان بند ہوتی ہے۔ گرمی لگنا، خراب نیند اور موڈ بدلنا عام ہیں اور ان میں مدد مل سکتی ہے۔"
+    },
+    {
+     "en": "Any bleeding after periods have stopped for a year needs a doctor's check.",
+     "hi": "एक साल माहवारी बंद रहने के बाद कोई भी ख़ून आए तो डॉक्टर से जाँच ज़रूरी है।",
+     "ur": "ایک سال ماہواری بند رہنے کے بعد کوئی بھی خون آئے تو ڈاکٹر سے جانچ ضروری ہے۔"
+    },
+    {
+     "en": "Bones get weaker with age: walk daily, get sunlight, and eat milk, curd, ragi and pulses.",
+     "hi": "उम्र के साथ हड्डियाँ कमज़ोर होती हैं: रोज़ चलें, धूप लें, और दूध, दही, रागी और दालें खाएँ।",
+     "ur": "عمر کے ساتھ ہڈیاں کمزور ہوتی ہیں: روزانہ چلیں، دھوپ لیں، اور دودھ، دہی، راگی اور دالیں کھائیں۔"
+    },
+    {
+     "en": "Stay connected: loneliness affects health. Elderline 14567 offers a friendly voice.",
+     "hi": "जुड़ी रहें: अकेलापन सेहत पर असर डालता है। एल्डरलाइन 14567 पर कोई अपनेपन से बात करेगा।",
+     "ur": "جڑی رہیں: تنہائی صحت پر اثر ڈالتی ہے۔ ایلڈر لائن 14567 پر کوئی اپنائیت سے بات کرے گا۔"
+    }
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "name": "Skill India Digital Hub",
+   "url": "https://www.skillindiadigital.gov.in",
+   "what": {
+    "en": "Free skill courses with government certificates",
+    "hi": "सरकारी प्रमाणपत्र के साथ मुफ़्त कौशल कोर्स",
+    "ur": "سرکاری سرٹیفکیٹ کے ساتھ مفت ہنر کورس"
+   }
+  },
+  {
+   "name": "SWAYAM",
+   "url": "https://swayam.gov.in",
+   "what": {
+    "en": "Free university courses from IITs and others",
+    "hi": "IIT और अन्य संस्थानों के मुफ़्त विश्वविद्यालय कोर्स",
+    "ur": "IIT اور دیگر اداروں کے مفت یونیورسٹی کورس"
+   }
+  },
+  {
+   "name": "National Career Service",
+   "url": "https://www.ncs.gov.in",
+   "what": {
+    "en": "Jobs, job fairs and counselling",
+    "hi": "नौकरियाँ, रोज़गार मेले और काउंसलिंग",
+    "ur": "نوکریاں، روزگار میلے اور کاؤنسلنگ"
+   }
+  },
+  {
+   "name": "NIOS",
+   "url": "https://www.nios.ac.in",
+   "what": {
+    "en": "Finish Class 10 or 12 at any age, from home",
+    "hi": "किसी भी उम्र में घर से कक्षा 10 या 12 पूरी करें",
+    "ur": "کسی بھی عمر میں گھر سے جماعت 10 یا 12 مکمل کریں"
+   }
+  },
+  {
+   "name": "IGNOU",
+   "url": "https://www.ignou.ac.in",
+   "what": {
+    "en": "Distance degrees and diplomas, low fees",
+    "hi": "दूरस्थ डिग्री और डिप्लोमा, कम फ़ीस",
+    "ur": "فاصلاتی ڈگریاں اور ڈپلومے، کم فیس"
+   }
+  },
+  {
+   "name": "Google Career Certificates (scholarships)",
+   "url": "https://grow.google",
+   "what": {
+    "en": "Digital marketing, IT support, data; free scholarships through partners",
+    "hi": "डिजिटल मार्केटिंग, IT सपोर्ट, डेटा; साझेदारों के ज़रिए मुफ़्त छात्रवृत्ति",
+    "ur": "ڈیجیٹل مارکیٹنگ، IT سپورٹ، ڈیٹا؛ شراکت داروں کے ذریعے مفت وظائف"
+   }
+  },
+  {
+   "name": "Udyam Registration",
+   "url": "https://udyamregistration.gov.in",
+   "what": {
+    "en": "Free registration for your small business",
+    "hi": "आपके छोटे व्यवसाय के लिए मुफ़्त पंजीकरण",
+    "ur": "آپ کے چھوٹے کاروبار کے لیے مفت رجسٹریشن"
+   }
+  },
+  {
+   "name": "GeM (Government e-Marketplace)",
+   "url": "https://gem.gov.in",
+   "what": {
+    "en": "Sell products to government buyers; has a Womaniya programme for women sellers",
+    "hi": "सरकारी ख़रीदारों को उत्पाद बेचें; महिला विक्रेताओं के लिए वुमनिया कार्यक्रम",
+    "ur": "سرکاری خریداروں کو مصنوعات بیچیں؛ خواتین فروخت کنندگان کے لیے وومنیا پروگرام"
+   }
+  }
+ ],
+ "restart": [
+  {
+   "en": "A career break is not a gap to hide. Write it on your resume as 'Career break: family care' with dates, and add what you learnt.",
+   "hi": "करियर ब्रेक छुपाने वाली कमी नहीं है। रेज़्यूमे में तारीख़ों के साथ 'करियर ब्रेक: परिवार की देखभाल' लिखें, और जो सीखा वह जोड़ें।",
+   "ur": "کیریئر بریک چھپانے والی کمی نہیں۔ ریزیومے میں تاریخوں کے ساتھ 'کیریئر بریک: خاندان کی دیکھ بھال' لکھیں، اور جو سیکھا وہ شامل کریں۔"
+  },
+  {
+   "en": "Search for 'returnship' or 'second career' programmes: many large companies run paid return-to-work programmes for women.",
+   "hi": "'रिटर्नशिप' या 'सेकंड करियर' कार्यक्रम खोजें: कई बड़ी कंपनियाँ महिलाओं के लिए सवेतन काम पर वापसी कार्यक्रम चलाती हैं।",
+   "ur": "'ریٹرن شپ' یا 'سیکنڈ کیریئر' پروگرام تلاش کریں: کئی بڑی کمپنیاں خواتین کے لیے تنخواہ والے کام پر واپسی پروگرام چلاتی ہیں۔"
+  },
+  {
+   "en": "Refresh one skill with a short free course before applying, and mention it.",
+   "hi": "आवेदन से पहले छोटे मुफ़्त कोर्स से एक कौशल ताज़ा करें, और उसका ज़िक्र करें।",
+   "ur": "درخواست سے پہلے چھوٹے مفت کورس سے ایک ہنر تازہ کریں، اور اس کا ذکر کریں۔"
+  },
+  {
+   "en": "Ask former colleagues for referrals; most returners find work through people they know.",
+   "hi": "पुराने सहकर्मियों से रेफ़रल माँगें; ज़्यादातर लौटने वाली महिलाओं को जान-पहचान से काम मिलता है।",
+   "ur": "پرانے ساتھیوں سے ریفرل مانگیں؛ زیادہ تر لوٹنے والی خواتین کو جان پہچان سے کام ملتا ہے۔"
+  },
+  {
+   "en": "Part-time, freelance and remote roles are a good bridge back to full-time work.",
+   "hi": "पार्ट-टाइम, फ़्रीलांस और रिमोट काम फ़ुल-टाइम काम पर लौटने का अच्छा पुल हैं।",
+   "ur": "پارٹ ٹائم، فری لانس اور ریموٹ کام فل ٹائم کام پر لوٹنے کا اچھا پل ہیں۔"
+  }
+ ],
+ "leaders": [
+  {
+   "name": "Savitribai Phule",
+   "what": {
+    "en": "Opened one of India's first schools for girls in Pune in 1848 and became its first woman teacher.",
+    "hi": "1848 में पुणे में लड़कियों के लिए भारत के पहले स्कूलों में से एक खोला और उसकी पहली महिला शिक्षिका बनीं।",
+    "ur": "1848 میں پونے میں لڑکیوں کے لیے بھارت کے پہلے اسکولوں میں سے ایک کھولا اور اس کی پہلی خاتون استاد بنیں۔"
+   }
+  },
+  {
+   "name": "Fatima Sheikh",
+   "what": {
+    "en": "Taught alongside Savitribai Phule and is remembered as one of India's first Muslim women teachers.",
+    "hi": "सावित्रीबाई फुले के साथ पढ़ाया और भारत की पहली मुस्लिम महिला शिक्षिकाओं में गिनी जाती हैं।",
+    "ur": "ساوتری بائی پھلے کے ساتھ پڑھایا اور بھارت کی پہلی مسلم خاتون استادوں میں شمار ہوتی ہیں۔"
+   }
+  },
+  {
+   "name": "Anandibai Joshi",
+   "what": {
+    "en": "In 1886 became one of the first Indian women to earn a degree in Western medicine.",
+    "hi": "1886 में पश्चिमी चिकित्सा में डिग्री पाने वाली पहली भारतीय महिलाओं में से एक बनीं।",
+    "ur": "1886 میں مغربی طب میں ڈگری پانے والی پہلی بھارتی خواتین میں سے ایک بنیں۔"
+   }
+  },
+  {
+   "name": "Sarojini Naidu",
+   "what": {
+    "en": "Poet and freedom fighter; the first woman Governor of an Indian state (Uttar Pradesh, 1947).",
+    "hi": "कवयित्री और स्वतंत्रता सेनानी; भारत के किसी राज्य की पहली महिला राज्यपाल (उत्तर प्रदेश, 1947)।",
+    "ur": "شاعرہ اور مجاہد آزادی؛ بھارت کی کسی ریاست کی پہلی خاتون گورنر (اتر پردیش، 1947)۔"
+   }
+  },
+  {
+   "name": "Begum Rokeya",
+   "what": {
+    "en": "Wrote about women's freedom and founded a school for Muslim girls in Kolkata in 1911.",
+    "hi": "महिलाओं की आज़ादी पर लिखा और 1911 में कोलकाता में मुस्लिम लड़कियों के लिए स्कूल खोला।",
+    "ur": "خواتین کی آزادی پر لکھا اور 1911 میں کولکاتا میں مسلم لڑکیوں کے لیے اسکول کھولا۔"
+   }
+  },
+  {
+   "name": "Indira Gandhi",
+   "what": {
+    "en": "India's first woman Prime Minister (1966).",
+    "hi": "भारत की पहली महिला प्रधानमंत्री (1966)।",
+    "ur": "بھارت کی پہلی خاتون وزیر اعظم (1966)۔"
+   }
+  },
+  {
+   "name": "Kalpana Chawla",
+   "what": {
+    "en": "The first woman of Indian origin to go to space (1997).",
+    "hi": "अंतरिक्ष में जाने वाली भारतीय मूल की पहली महिला (1997)।",
+    "ur": "خلا میں جانے والی بھارتی نژاد پہلی خاتون (1997)۔"
+   }
+  },
+  {
+   "name": "Mary Kom",
+   "what": {
+    "en": "Six-time world champion boxer and Olympic bronze medallist (2012).",
+    "hi": "छह बार की विश्व चैंपियन मुक्केबाज़ और ओलंपिक कांस्य पदक विजेता (2012)।",
+    "ur": "چھ بار کی عالمی چیمپئن باکسر اور اولمپک کانسی کا تمغہ جیتنے والی (2012)۔"
+   }
+  },
+  {
+   "name": "Ela Bhatt",
+   "what": {
+    "en": "Founded SEWA in 1972, a union that helped lakhs of women in informal work get savings, credit and rights.",
+    "hi": "1972 में SEWA की स्थापना की, एक संगठन जिसने असंगठित काम करने वाली लाखों महिलाओं को बचत, ऋण और अधिकार दिलाए।",
+    "ur": "1972 میں SEWA قائم کی، ایک تنظیم جس نے غیر منظم کام کرنے والی لاکھوں خواتین کو بچت، قرض اور حقوق دلائے۔"
+   }
+  },
+  {
+   "name": "Arunima Sinha",
+   "what": {
+    "en": "Lost a leg in 2011 and in 2013 became the first woman amputee to climb Mount Everest.",
+    "hi": "2011 में एक पैर खोया और 2013 में माउंट एवरेस्ट पर चढ़ने वाली पहली दिव्यांग (एक पैर) महिला बनीं।",
+    "ur": "2011 میں ایک ٹانگ کھوئی اور 2013 میں ماؤنٹ ایورسٹ سر کرنے والی پہلی معذور (ایک ٹانگ) خاتون بنیں۔"
+   }
+  },
+  {
+   "name": "Avani Chaturvedi",
+   "what": {
+    "en": "One of India's first three women fighter pilots (2016).",
+    "hi": "भारत की पहली तीन महिला लड़ाकू पायलटों में से एक (2016)।",
+    "ur": "بھارت کی پہلی تین خواتین فائٹر پائلٹس میں سے ایک (2016)۔"
+   }
+  },
+  {
+   "name": "Tessy Thomas",
+   "what": {
+    "en": "Missile scientist, called the 'Missile Woman of India', who led the Agni-IV project.",
+    "hi": "मिसाइल वैज्ञानिक, जिन्हें 'भारत की मिसाइल वुमन' कहा जाता है, जिन्होंने अग्नि-IV परियोजना का नेतृत्व किया।",
+    "ur": "میزائل سائنسدان، جنہیں 'بھارت کی میزائل وومن' کہا جاتا ہے، جنہوں نے اگنی-IV منصوبے کی قیادت کی۔"
+   }
+  },
+  {
+   "name": "Malala Yousafzai",
+   "what": {
+    "en": "Education campaigner; at 17 the youngest person to receive the Nobel Peace Prize (2014).",
+    "hi": "शिक्षा अभियान चलाने वाली; 17 साल की उम्र में नोबेल शांति पुरस्कार पाने वाली सबसे कम उम्र की व्यक्ति (2014)।",
+    "ur": "تعلیم کی مہم چلانے والی؛ 17 سال کی عمر میں نوبیل امن انعام پانے والی سب سے کم عمر شخص (2014)۔"
+   }
+  },
+  {
+   "name": "Marie Curie",
+   "what": {
+    "en": "The first person to win two Nobel Prizes in two sciences, physics (1903) and chemistry (1911).",
+    "hi": "दो विज्ञानों, भौतिकी (1903) और रसायन (1911) में दो नोबेल पुरस्कार जीतने वाली पहली व्यक्ति।",
+    "ur": "دو سائنسوں، طبیعیات (1903) اور کیمیا (1911) میں دو نوبیل انعام جیتنے والی پہلی شخص۔"
+   }
+  },
+  {
+   "name": "Wangari Maathai",
+   "what": {
+    "en": "Started the Green Belt Movement, which planted tens of millions of trees; Nobel Peace Prize 2004.",
+    "hi": "ग्रीन बेल्ट आंदोलन शुरू किया, जिसने करोड़ों पेड़ लगाए; नोबेल शांति पुरस्कार 2004।",
+    "ur": "گرین بیلٹ تحریک شروع کی، جس نے کروڑوں درخت لگائے؛ نوبیل امن انعام 2004۔"
+   }
+  }
+ ]
+}

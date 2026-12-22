@@ -1,0 +1,810 @@
+{
+ "checked": "21 December 2026",
+ "items": [
+  {
+   "id": "dv",
+   "ages": "18+",
+   "icon": "home",
+   "title": {
+    "en": "Violence at home",
+    "hi": "घर में हिंसा",
+    "ur": "گھر میں تشدد"
+   },
+   "law": {
+    "en": "Protection of Women from Domestic Violence Act, 2005",
+    "hi": "घरेलू हिंसा से महिलाओं का संरक्षण अधिनियम, 2005",
+    "ur": "گھریلو تشدد سے خواتین کے تحفظ کا قانون، 2005"
+   },
+   "summary": {
+    "en": "Abuse at home is not only beating. The law covers physical, sexual, verbal and emotional, and economic abuse by a husband, partner or family member.",
+    "hi": "घर में दुर्व्यवहार सिर्फ़ मारपीट नहीं है। क़ानून पति, साथी या परिवार के सदस्य द्वारा शारीरिक, यौन, मौखिक और भावनात्मक, और आर्थिक दुर्व्यवहार को शामिल करता है।",
+    "ur": "گھر میں بدسلوکی صرف مار پیٹ نہیں۔ قانون شوہر، ساتھی یا خاندان کے فرد کی طرف سے جسمانی، جنسی، زبانی اور جذباتی، اور معاشی بدسلوکی کو شامل کرتا ہے۔"
+   },
+   "points": [
+    {
+     "en": "You have the right to live in the shared home. You cannot be thrown out while the case goes on.",
+     "hi": "आपको साझा घर में रहने का अधिकार है। मामला चलने तक आपको निकाला नहीं जा सकता।",
+     "ur": "آپ کو مشترکہ گھر میں رہنے کا حق ہے۔ مقدمہ چلنے تک آپ کو نکالا نہیں جا سکتا۔"
+    },
+    {
+     "en": "A magistrate can order protection, residence, money for expenses, and temporary custody of children.",
+     "hi": "मजिस्ट्रेट सुरक्षा, निवास, ख़र्च के लिए पैसे और बच्चों की अस्थायी कस्टडी का आदेश दे सकता है।",
+     "ur": "مجسٹریٹ تحفظ، رہائش، اخراجات کے لیے رقم اور بچوں کی عارضی تحویل کا حکم دے سکتا ہے۔"
+    },
+    {
+     "en": "It is a civil remedy: you can use it with or without a police case. There is no fee.",
+     "hi": "यह दीवानी उपाय है: पुलिस केस के साथ या उसके बिना भी इसका उपयोग कर सकती हैं। कोई फ़ीस नहीं।",
+     "ur": "یہ دیوانی راستہ ہے: پولیس کیس کے ساتھ یا اس کے بغیر بھی استعمال کر سکتی ہیں۔ کوئی فیس نہیں۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "If you are in danger now, call 112.",
+     "hi": "अगर अभी ख़तरा है, 112 पर कॉल करें।",
+     "ur": "اگر ابھی خطرہ ہے تو 112 پر کال کریں۔"
+    },
+    {
+     "en": "Call 181 or go to a One Stop Centre for shelter, medical help, counselling and a lawyer.",
+     "hi": "आश्रय, इलाज, काउंसलिंग और वकील के लिए 181 पर कॉल करें या वन स्टॉप सेंटर जाएँ।",
+     "ur": "پناہ، علاج، کاؤنسلنگ اور وکیل کے لیے 181 پر کال کریں یا ون اسٹاپ سینٹر جائیں۔"
+    },
+    {
+     "en": "Ask the district Protection Officer or the magistrate's court to file a Domestic Incident Report.",
+     "hi": "ज़िले के संरक्षण अधिकारी या मजिस्ट्रेट कोर्ट से घरेलू घटना रिपोर्ट दर्ज कराने को कहें।",
+     "ur": "ضلع کے پروٹیکشن آفیسر یا مجسٹریٹ کورٹ سے گھریلو واقعہ رپورٹ درج کرانے کو کہیں۔"
+    },
+    {
+     "en": "Keep proof if it is safe: photos of injuries, medical papers, messages, names of witnesses.",
+     "hi": "अगर सुरक्षित हो तो सबूत रखें: चोट की तस्वीरें, मेडिकल काग़ज़, संदेश, गवाहों के नाम।",
+     "ur": "اگر محفوظ ہو تو ثبوت رکھیں: چوٹ کی تصاویر، میڈیکل کاغذات، پیغامات، گواہوں کے نام۔"
+    }
+   ],
+   "helplines": [
+    "112",
+    "181",
+    "14490",
+    "15100"
+   ],
+   "link": "https://nalsa.gov.in",
+   "link_label": "Official information"
+  },
+  {
+   "id": "dowry",
+   "ages": "18+",
+   "icon": "gavel",
+   "title": {
+    "en": "Dowry and cruelty",
+    "hi": "दहेज और क्रूरता",
+    "ur": "جہیز اور ظلم"
+   },
+   "law": {
+    "en": "Dowry Prohibition Act, 1961; Bharatiya Nyaya Sanhita 2023, sections 80, 85 and 86",
+    "hi": "दहेज प्रतिषेध अधिनियम, 1961; भारतीय न्याय संहिता 2023, धारा 80, 85 और 86",
+    "ur": "جہیز ممانعت قانون، 1961؛ بھارتیہ نیائے سنہتا 2023، دفعات 80، 85 اور 86"
+   },
+   "summary": {
+    "en": "Giving, taking or asking for dowry is a crime. Cruelty by a husband or his relatives is a crime under section 85 of the BNS (this was section 498A of the old IPC).",
+    "hi": "दहेज देना, लेना या माँगना अपराध है। पति या उसके रिश्तेदारों की क्रूरता BNS की धारा 85 के तहत अपराध है (पुराने IPC में यह धारा 498A थी)।",
+    "ur": "جہیز دینا، لینا یا مانگنا جرم ہے۔ شوہر یا اس کے رشتہ داروں کا ظلم BNS کی دفعہ 85 کے تحت جرم ہے (پرانے IPC میں یہ دفعہ 498A تھی)۔"
+   },
+   "points": [
+    {
+     "en": "The new criminal laws (BNS) replaced the IPC on 1 July 2024. Section 86 explains what counts as cruelty, including harassment for dowry.",
+     "hi": "नए आपराधिक क़ानूनों (BNS) ने 1 जुलाई 2024 को IPC की जगह ली। धारा 86 बताती है कि क्रूरता क्या है, जिसमें दहेज के लिए उत्पीड़न भी शामिल है।",
+     "ur": "نئے فوجداری قوانین (BNS) نے 1 جولائی 2024 کو IPC کی جگہ لی۔ دفعہ 86 بتاتی ہے کہ ظلم کیا ہے، جس میں جہیز کے لیے ہراسانی بھی شامل ہے۔"
+    },
+    {
+     "en": "A death linked to dowry within seven years of marriage is dowry death (section 80 BNS, old 304B).",
+     "hi": "शादी के सात साल के अंदर दहेज से जुड़ी मौत दहेज हत्या है (BNS धारा 80, पुरानी 304B)।",
+     "ur": "شادی کے سات سال کے اندر جہیز سے جڑی موت جہیز قتل ہے (BNS دفعہ 80، پرانی 304B)۔"
+    },
+    {
+     "en": "Gifts given to the bride are her own property (stridhan). She can ask for them back at any time.",
+     "hi": "दुल्हन को दिए गए तोहफ़े उसकी अपनी संपत्ति (स्त्रीधन) हैं। वह कभी भी उन्हें वापस माँग सकती है।",
+     "ur": "دلہن کو دیے گئے تحفے اس کی اپنی ملکیت (استری دھن) ہیں۔ وہ کبھی بھی انہیں واپس مانگ سکتی ہے۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Go to any police station and file an FIR. Police must register it; you can also file an e-FIR where your state allows.",
+     "hi": "किसी भी थाने में जाकर FIR दर्ज कराएँ। पुलिस को इसे दर्ज करना होगा; जहाँ राज्य अनुमति दे वहाँ ई-FIR भी कर सकती हैं।",
+     "ur": "کسی بھی تھانے جا کر FIR درج کرائیں۔ پولیس کو اسے درج کرنا ہوگا؛ جہاں ریاست اجازت دے وہاں ای-FIR بھی کر سکتی ہیں۔"
+    },
+    {
+     "en": "Keep a list of what was demanded, by whom and when, and any messages or witnesses.",
+     "hi": "क्या, किसने और कब माँगा, इसकी सूची और कोई संदेश या गवाह संभालकर रखें।",
+     "ur": "کیا، کس نے اور کب مانگا، اس کی فہرست اور کوئی پیغامات یا گواہ سنبھال کر رکھیں۔"
+    },
+    {
+     "en": "Call 181 or NCW 14490 for support, and 15100 for a free lawyer.",
+     "hi": "मदद के लिए 181 या NCW 14490 पर, और मुफ़्त वकील के लिए 15100 पर कॉल करें।",
+     "ur": "مدد کے لیے 181 یا NCW 14490 پر، اور مفت وکیل کے لیے 15100 پر کال کریں۔"
+    }
+   ],
+   "helplines": [
+    "181",
+    "14490",
+    "15100",
+    "112"
+   ],
+   "link": "https://www.ncw.gov.in",
+   "link_label": "Official information"
+  },
+  {
+   "id": "posh",
+   "ages": "18+",
+   "icon": "work",
+   "title": {
+    "en": "Sexual harassment at work",
+    "hi": "कार्यस्थल पर यौन उत्पीड़न",
+    "ur": "کام کی جگہ پر جنسی ہراسانی"
+   },
+   "law": {
+    "en": "Sexual Harassment of Women at Workplace (POSH) Act, 2013",
+    "hi": "कार्यस्थल पर महिलाओं का यौन उत्पीड़न (POSH) अधिनियम, 2013",
+    "ur": "کام کی جگہ پر خواتین کی جنسی ہراسانی (POSH) قانون، 2013"
+   },
+   "summary": {
+    "en": "Unwelcome touching, sexual remarks, showing pornography, or asking for sexual favours at work is harassment. Every woman is covered, including domestic workers.",
+    "hi": "काम पर अनचाहा छूना, यौन टिप्पणियाँ, अश्लील चीज़ें दिखाना या यौन माँग करना उत्पीड़न है। हर महिला इसमें शामिल है, घरेलू कामगार भी।",
+    "ur": "کام پر ناپسندیدہ چھونا، جنسی تبصرے، فحش چیزیں دکھانا یا جنسی مطالبہ کرنا ہراسانی ہے۔ ہر عورت اس میں شامل ہے، گھریلو ملازمہ بھی۔"
+   },
+   "points": [
+    {
+     "en": "Workplaces with 10 or more employees must have an Internal Committee (IC).",
+     "hi": "10 या अधिक कर्मचारियों वाले कार्यस्थल में आंतरिक समिति (IC) होनी चाहिए।",
+     "ur": "10 یا زیادہ ملازمین والی جگہ پر اندرونی کمیٹی (IC) ہونی چاہیے۔"
+    },
+    {
+     "en": "Smaller workplaces, domestic work, or a complaint against the employer go to the district Local Committee (LC).",
+     "hi": "छोटे कार्यस्थल, घरेलू काम, या मालिक के ख़िलाफ़ शिकायत ज़िले की स्थानीय समिति (LC) में जाती है।",
+     "ur": "چھوٹی جگہ، گھریلو کام، یا مالک کے خلاف شکایت ضلع کی مقامی کمیٹی (LC) میں جاتی ہے۔"
+    },
+    {
+     "en": "Complain in writing within 3 months of the incident (it can be extended by 3 more months). The inquiry must finish in 90 days.",
+     "hi": "घटना के 3 महीने के अंदर लिखित शिकायत करें (इसे 3 महीने और बढ़ाया जा सकता है)। जाँच 90 दिनों में पूरी होनी चाहिए।",
+     "ur": "واقعے کے 3 مہینے کے اندر تحریری شکایت کریں (اسے مزید 3 مہینے بڑھایا جا سکتا ہے)۔ انکوائری 90 دن میں مکمل ہونی چاہیے۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Write down what happened: date, place, words or actions, and who saw it.",
+     "hi": "क्या हुआ लिखें: तारीख़, जगह, शब्द या हरकत, और किसने देखा।",
+     "ur": "کیا ہوا لکھیں: تاریخ، جگہ، الفاظ یا حرکت، اور کس نے دیکھا۔"
+    },
+    {
+     "en": "Give a written complaint to your IC, or file online on the SHe-Box portal, which sends it to the right committee.",
+     "hi": "अपनी IC को लिखित शिकायत दें, या SHe-Box पोर्टल पर ऑनलाइन करें, जो इसे सही समिति तक भेजता है।",
+     "ur": "اپنی IC کو تحریری شکایت دیں، یا SHe-Box پورٹل پر آن لائن کریں، جو اسے صحیح کمیٹی تک بھیجتا ہے۔"
+    },
+    {
+     "en": "You can also go to the police if it is a crime (for example stalking or assault). Use the letter drafter in Hausla to start.",
+     "hi": "अगर यह अपराध है (जैसे पीछा करना या हमला) तो पुलिस के पास भी जा सकती हैं। शुरू करने के लिए Hausla के पत्र लेखक का उपयोग करें।",
+     "ur": "اگر یہ جرم ہے (جیسے پیچھا کرنا یا حملہ) تو پولیس کے پاس بھی جا سکتی ہیں۔ شروع کرنے کے لیے Hausla کا خط لکھنے والا استعمال کریں۔"
+    }
+   ],
+   "helplines": [
+    "181",
+    "14490",
+    "15100"
+   ],
+   "link": "https://shebox.wcd.gov.in",
+   "link_label": "SHe-Box"
+  },
+  {
+   "id": "police",
+   "ages": "all",
+   "icon": "local_police",
+   "title": {
+    "en": "Your rights with the police",
+    "hi": "पुलिस के साथ आपके अधिकार",
+    "ur": "پولیس کے ساتھ آپ کے حقوق"
+   },
+   "law": {
+    "en": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+    "hi": "भारतीय नागरिक सुरक्षा संहिता (BNSS), 2023",
+    "ur": "بھارتیہ ناگرک سرکشا سنہتا (BNSS)، 2023"
+   },
+   "summary": {
+    "en": "You can report a crime at any police station, wherever it happened. This is called a Zero FIR; the police transfer it to the right station.",
+    "hi": "आप किसी भी थाने में अपराध की रिपोर्ट कर सकती हैं, चाहे वह कहीं भी हुआ हो। इसे ज़ीरो FIR कहते हैं; पुलिस इसे सही थाने भेजती है।",
+    "ur": "آپ کسی بھی تھانے میں جرم کی رپورٹ کر سکتی ہیں، چاہے وہ کہیں بھی ہوا ہو۔ اسے زیرو FIR کہتے ہیں؛ پولیس اسے صحیح تھانے بھیجتی ہے۔"
+   },
+   "points": [
+    {
+     "en": "Many police stations have a Women Help Desk, most led by women officers.",
+     "hi": "कई थानों में महिला हेल्प डेस्क है, ज़्यादातर महिला अधिकारी चलाती हैं।",
+     "ur": "کئی تھانوں میں خواتین ہیلپ ڈیسک ہے، زیادہ تر خواتین افسر چلاتی ہیں۔"
+    },
+    {
+     "en": "You must get a free copy of the FIR. Read your statement before you sign it.",
+     "hi": "आपको FIR की मुफ़्त कॉपी मिलनी चाहिए। बयान पर दस्तख़त से पहले उसे पढ़ें।",
+     "ur": "آپ کو FIR کی مفت کاپی ملنی چاہیے۔ بیان پر دستخط سے پہلے اسے پڑھیں۔"
+    },
+    {
+     "en": "The name of a survivor of a sexual offence must not be made public.",
+     "hi": "यौन अपराध की पीड़ित का नाम सार्वजनिक नहीं किया जा सकता।",
+     "ur": "جنسی جرم کی متاثرہ کا نام عام نہیں کیا جا سکتا۔"
+    },
+    {
+     "en": "All hospitals must give free first aid and treatment to survivors of rape and acid attacks.",
+     "hi": "सभी अस्पतालों को बलात्कार और तेज़ाब हमले की पीड़ितों को मुफ़्त प्राथमिक उपचार और इलाज देना होगा।",
+     "ur": "تمام اسپتالوں کو زیادتی اور تیزاب حملے کی متاثرین کو مفت ابتدائی طبی امداد اور علاج دینا ہوگا۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "If the police refuse to register your complaint, send it in writing to the Superintendent of Police, or ask the magistrate.",
+     "hi": "अगर पुलिस शिकायत दर्ज करने से मना करे, तो लिखित में पुलिस अधीक्षक को भेजें, या मजिस्ट्रेट से कहें।",
+     "ur": "اگر پولیس شکایت درج کرنے سے انکار کرے تو تحریری طور پر سپرنٹنڈنٹ آف پولیس کو بھیجیں، یا مجسٹریٹ سے کہیں۔"
+    },
+    {
+     "en": "Take someone you trust with you if you can. You can ask for a woman officer.",
+     "hi": "हो सके तो किसी भरोसेमंद को साथ ले जाएँ। आप महिला अधिकारी माँग सकती हैं।",
+     "ur": "ہو سکے تو کسی بھروسے والے کو ساتھ لے جائیں۔ آپ خاتون افسر مانگ سکتی ہیں۔"
+    },
+    {
+     "en": "Call NCW 14490 if the police do not act.",
+     "hi": "अगर पुलिस कार्रवाई न करे तो NCW 14490 पर कॉल करें।",
+     "ur": "اگر پولیس کارروائی نہ کرے تو NCW 14490 پر کال کریں۔"
+    }
+   ],
+   "helplines": [
+    "112",
+    "14490",
+    "15100"
+   ],
+   "link": "https://www.ncw.gov.in",
+   "link_label": "Official information"
+  },
+  {
+   "id": "sexual",
+   "ages": "all",
+   "icon": "shield",
+   "title": {
+    "en": "Stalking, harassment and assault",
+    "hi": "पीछा करना, उत्पीड़न और हमला",
+    "ur": "پیچھا کرنا، ہراسانی اور حملہ"
+   },
+   "law": {
+    "en": "Bharatiya Nyaya Sanhita 2023, sections 74 to 79",
+    "hi": "भारतीय न्याय संहिता 2023, धारा 74 से 79",
+    "ur": "بھارتیہ نیائے سنہتا 2023، دفعات 74 تا 79"
+   },
+   "summary": {
+    "en": "Following you, watching you online, sexual remarks, touching, or secretly filming you are crimes.",
+    "hi": "आपका पीछा करना, ऑनलाइन नज़र रखना, यौन टिप्पणी, छूना, या छुपकर वीडियो बनाना अपराध हैं।",
+    "ur": "آپ کا پیچھا کرنا، آن لائن نظر رکھنا، جنسی تبصرہ، چھونا، یا چھپ کر ویڈیو بنانا جرائم ہیں۔"
+   },
+   "points": [
+    {
+     "en": "Sexual harassment is section 75, voyeurism (secret filming) section 77, stalking section 78 of the BNS. Stalking includes watching your email, phone or social media.",
+     "hi": "यौन उत्पीड़न धारा 75, छुपकर देखना या फ़िल्माना धारा 77, पीछा करना BNS की धारा 78 है। पीछा करने में आपके ईमेल, फ़ोन या सोशल मीडिया पर नज़र रखना भी शामिल है।",
+     "ur": "جنسی ہراسانی دفعہ 75، چھپ کر دیکھنا یا فلمانا دفعہ 77، پیچھا کرنا BNS کی دفعہ 78 ہے۔ پیچھا کرنے میں آپ کے ای میل، فون یا سوشل میڈیا پر نظر رکھنا بھی شامل ہے۔"
+    },
+    {
+     "en": "Assault to outrage a woman's modesty is section 74; words or gestures meant to insult her modesty are section 79.",
+     "hi": "महिला की लज्जा भंग करने के इरादे से हमला धारा 74; उसकी लज्जा का अपमान करने वाले शब्द या इशारे धारा 79 हैं।",
+     "ur": "عورت کی عزت پامال کرنے کے ارادے سے حملہ دفعہ 74؛ اس کی عزت کی توہین والے الفاظ یا اشارے دفعہ 79 ہیں۔"
+    },
+    {
+     "en": "It is never your fault, whatever you wore, where you were or what time it was.",
+     "hi": "यह कभी आपकी ग़लती नहीं, चाहे आपने कुछ भी पहना हो, आप कहीं भी हों या कोई भी समय हो।",
+     "ur": "یہ کبھی آپ کی غلطی نہیں، چاہے آپ نے کچھ بھی پہنا ہو، آپ کہیں بھی ہوں یا کوئی بھی وقت ہو۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Go to a safe place and call 112 if you are in danger.",
+     "hi": "सुरक्षित जगह जाएँ और ख़तरा हो तो 112 पर कॉल करें।",
+     "ur": "محفوظ جگہ جائیں اور خطرہ ہو تو 112 پر کال کریں۔"
+    },
+    {
+     "en": "Save screenshots, numbers, dates and names. Do not delete messages.",
+     "hi": "स्क्रीनशॉट, नंबर, तारीख़ें और नाम सहेजें। संदेश न मिटाएँ।",
+     "ur": "اسکرین شاٹ، نمبر، تاریخیں اور نام محفوظ کریں۔ پیغامات نہ مٹائیں۔"
+    },
+    {
+     "en": "File an FIR at any police station (Zero FIR). For online stalking also report at cybercrime.gov.in or 1930.",
+     "hi": "किसी भी थाने में FIR दर्ज कराएँ (ज़ीरो FIR)। ऑनलाइन पीछा करने पर cybercrime.gov.in या 1930 पर भी शिकायत करें।",
+     "ur": "کسی بھی تھانے میں FIR درج کرائیں (زیرو FIR)۔ آن لائن پیچھا کرنے پر cybercrime.gov.in یا 1930 پر بھی شکایت کریں۔"
+    }
+   ],
+   "helplines": [
+    "112",
+    "181",
+    "1930",
+    "14490"
+   ],
+   "link": "https://www.ncw.gov.in",
+   "link_label": "Official information"
+  },
+  {
+   "id": "maternity",
+   "ages": "18+",
+   "icon": "child_friendly",
+   "title": {
+    "en": "Maternity and work",
+    "hi": "मातृत्व और काम",
+    "ur": "ماں بننا اور کام"
+   },
+   "law": {
+    "en": "Code on Social Security, 2020 (in force from 21 November 2025)",
+    "hi": "सामाजिक सुरक्षा संहिता, 2020 (21 नवंबर 2025 से लागू)",
+    "ur": "سوشل سیکیورٹی کوڈ، 2020 (21 نومبر 2025 سے نافذ)"
+   },
+   "summary": {
+    "en": "Women who have worked at least 80 days in the 12 months before the expected delivery get 26 weeks of paid maternity leave, at their average daily wage.",
+    "hi": "जिन महिलाओं ने प्रसव की संभावित तारीख़ से पहले के 12 महीनों में कम से कम 80 दिन काम किया है, उन्हें औसत दैनिक मज़दूरी पर 26 हफ़्ते की सवेतन मातृत्व छुट्टी मिलती है।",
+    "ur": "جن خواتین نے متوقع زچگی سے پہلے کے 12 مہینوں میں کم از کم 80 دن کام کیا ہے، انہیں اوسط یومیہ اجرت پر 26 ہفتے کی تنخواہ والی زچگی کی چھٹی ملتی ہے۔"
+   },
+   "points": [
+    {
+     "en": "Up to 8 of the 26 weeks can be taken before the due date.",
+     "hi": "26 में से 8 हफ़्ते तक प्रसव की तारीख़ से पहले ले सकती हैं।",
+     "ur": "26 میں سے 8 ہفتے تک زچگی کی تاریخ سے پہلے لے سکتی ہیں۔"
+    },
+    {
+     "en": "Adoptive and commissioning mothers get 12 weeks.",
+     "hi": "गोद लेने वाली और सरोगेसी से माँ बनने वाली महिलाओं को 12 हफ़्ते मिलते हैं।",
+     "ur": "گود لینے والی اور سروگیسی سے ماں بننے والی خواتین کو 12 ہفتے ملتے ہیں۔"
+    },
+    {
+     "en": "Workplaces with 50 or more employees must have a crèche. You get nursing breaks, and work from home where the work allows it.",
+     "hi": "50 या अधिक कर्मचारियों वाले कार्यस्थल में शिशुगृह (क्रेच) होना ज़रूरी है। स्तनपान के लिए छुट्टी मिलती है, और जहाँ काम अनुमति दे वहाँ घर से काम।",
+     "ur": "50 یا زیادہ ملازمین والی جگہ پر بچوں کا کمرہ (کریش) ضروری ہے۔ دودھ پلانے کے لیے وقفہ ملتا ہے، اور جہاں کام اجازت دے وہاں گھر سے کام۔"
+    },
+    {
+     "en": "You cannot be dismissed because of pregnancy or during maternity leave.",
+     "hi": "गर्भावस्था के कारण या मातृत्व छुट्टी के दौरान आपको नौकरी से नहीं निकाला जा सकता।",
+     "ur": "حمل کی وجہ سے یا زچگی کی چھٹی کے دوران آپ کو نوکری سے نہیں نکالا جا سکتا۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tell your employer in writing about the expected date and the leave you want. Use the maternity leave calculator in Hausla.",
+     "hi": "अपने नियोक्ता को लिखित में संभावित तारीख़ और छुट्टी के बारे में बताएँ। Hausla का मातृत्व छुट्टी कैलकुलेटर इस्तेमाल करें।",
+     "ur": "اپنے آجر کو تحریری طور پر متوقع تاریخ اور چھٹی کے بارے میں بتائیں۔ Hausla کا زچگی چھٹی کیلکولیٹر استعمال کریں۔"
+    },
+    {
+     "en": "Informal workers: ask the anganwadi about PMMVY (₹5,000 for the first child, ₹6,000 if the second child is a girl).",
+     "hi": "असंगठित कामगार: PMMVY के बारे में आंगनवाड़ी से पूछें (पहले बच्चे के लिए ₹5,000, दूसरी संतान बेटी हो तो ₹6,000)।",
+     "ur": "غیر منظم مزدور: PMMVY کے بارے میں آنگن واڑی سے پوچھیں (پہلے بچے کے لیے ₹5,000، دوسری اولاد بیٹی ہو تو ₹6,000)۔"
+    },
+    {
+     "en": "If the employer refuses, complain to the labour office or get a free lawyer on 15100.",
+     "hi": "अगर नियोक्ता मना करे, तो श्रम कार्यालय में शिकायत करें या 15100 पर मुफ़्त वकील लें।",
+     "ur": "اگر آجر انکار کرے تو لیبر آفس میں شکایت کریں یا 15100 پر مفت وکیل لیں۔"
+    }
+   ],
+   "helplines": [
+    "15100",
+    "181"
+   ],
+   "link": "https://labour.gov.in",
+   "link_label": "Ministry of Labour"
+  },
+  {
+   "id": "equal_pay",
+   "ages": "18+",
+   "icon": "payments",
+   "title": {
+    "en": "Equal pay and fair work",
+    "hi": "बराबर वेतन और उचित काम",
+    "ur": "برابر تنخواہ اور منصفانہ کام"
+   },
+   "law": {
+    "en": "Code on Wages, 2019 and the other labour codes (in force from 21 November 2025)",
+    "hi": "मज़दूरी संहिता, 2019 और अन्य श्रम संहिताएँ (21 नवंबर 2025 से लागू)",
+    "ur": "اجرت کوڈ، 2019 اور دیگر لیبر کوڈ (21 نومبر 2025 سے نافذ)"
+   },
+   "summary": {
+    "en": "An employer cannot pay a woman less than a man for the same or similar work, or treat her unfairly in hiring because she is a woman.",
+    "hi": "नियोक्ता एक जैसे या मिलते-जुलते काम के लिए महिला को पुरुष से कम वेतन नहीं दे सकता, न ही भर्ती में महिला होने के कारण भेदभाव कर सकता है।",
+    "ur": "آجر ایک جیسے یا ملتے جلتے کام کے لیے عورت کو مرد سے کم تنخواہ نہیں دے سکتا، نہ ہی بھرتی میں عورت ہونے کی وجہ سے امتیاز کر سکتا ہے۔"
+   },
+   "points": [
+    {
+     "en": "Every worker should get an appointment letter.",
+     "hi": "हर कामगार को नियुक्ति पत्र मिलना चाहिए।",
+     "ur": "ہر مزدور کو تقرری خط ملنا چاہیے۔"
+    },
+    {
+     "en": "Women can work night shifts in all sectors with their consent, when the employer provides safety and transport.",
+     "hi": "महिलाएँ अपनी सहमति से सभी क्षेत्रों में रात की पाली में काम कर सकती हैं, जब नियोक्ता सुरक्षा और परिवहन दे।",
+     "ur": "خواتین اپنی رضامندی سے تمام شعبوں میں رات کی شفٹ میں کام کر سکتی ہیں، جب آجر حفاظت اور ٹرانسپورٹ دے۔"
+    },
+    {
+     "en": "Use the wage gap calculator in Hausla to compare your pay with national averages.",
+     "hi": "राष्ट्रीय औसत से अपना वेतन मिलाने के लिए Hausla का वेतन अंतर कैलकुलेटर इस्तेमाल करें।",
+     "ur": "قومی اوسط سے اپنی تنخواہ ملانے کے لیے Hausla کا تنخواہ فرق کیلکولیٹر استعمال کریں۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Keep your appointment letter, pay slips and bank statements.",
+     "hi": "अपना नियुक्ति पत्र, वेतन पर्चियाँ और बैंक स्टेटमेंट संभालें।",
+     "ur": "اپنا تقرری خط، تنخواہ کی پرچیاں اور بینک اسٹیٹمنٹ سنبھالیں۔"
+    },
+    {
+     "en": "Raise it in writing with HR first; then the labour office in your district.",
+     "hi": "पहले HR से लिखित में बात करें; फिर अपने ज़िले के श्रम कार्यालय से।",
+     "ur": "پہلے HR سے تحریری طور پر بات کریں؛ پھر اپنے ضلع کے لیبر آفس سے۔"
+    }
+   ],
+   "helplines": [
+    "15100"
+   ],
+   "link": "https://labour.gov.in",
+   "link_label": "Ministry of Labour"
+  },
+  {
+   "id": "property",
+   "ages": "all",
+   "icon": "account_balance",
+   "title": {
+    "en": "Property and inheritance",
+    "hi": "संपत्ति और विरासत",
+    "ur": "جائیداد اور وراثت"
+   },
+   "law": {
+    "en": "Hindu Succession (Amendment) Act, 2005; personal laws; Indian Succession Act, 1925",
+    "hi": "हिंदू उत्तराधिकार (संशोधन) अधिनियम, 2005; व्यक्तिगत क़ानून; भारतीय उत्तराधिकार अधिनियम, 1925",
+    "ur": "ہندو جانشینی (ترمیمی) قانون، 2005؛ پرسنل لاز؛ انڈین سکسیشن ایکٹ، 1925"
+   },
+   "summary": {
+    "en": "Daughters have rights in their parents' property. Which law applies depends on the family's religion.",
+    "hi": "बेटियों का माता-पिता की संपत्ति में अधिकार है। कौन-सा क़ानून लागू होगा, यह परिवार के धर्म पर निर्भर करता है।",
+    "ur": "بیٹیوں کا والدین کی جائیداد میں حق ہے۔ کون سا قانون لاگو ہوگا، یہ خاندان کے مذہب پر منحصر ہے۔"
+   },
+   "points": [
+    {
+     "en": "Hindu, Sikh, Jain and Buddhist daughters are equal coparceners in ancestral property from birth, like sons (2005 law; Supreme Court, 2020). Being married does not end this right.",
+     "hi": "हिंदू, सिख, जैन और बौद्ध बेटियाँ जन्म से पैतृक संपत्ति में बेटों की तरह बराबर की हिस्सेदार हैं (2005 का क़ानून; सुप्रीम कोर्ट, 2020)। शादी से यह अधिकार ख़त्म नहीं होता।",
+     "ur": "ہندو، سکھ، جین اور بودھ بیٹیاں پیدائش سے آبائی جائیداد میں بیٹوں کی طرح برابر کی حصہ دار ہیں (2005 کا قانون؛ سپریم کورٹ، 2020)۔ شادی سے یہ حق ختم نہیں ہوتا۔"
+    },
+    {
+     "en": "Muslim women inherit fixed shares under Muslim personal law. Christian and Parsi women inherit under the Indian Succession Act.",
+     "hi": "मुस्लिम महिलाओं को मुस्लिम व्यक्तिगत क़ानून के तहत तय हिस्सा मिलता है। ईसाई और पारसी महिलाओं को भारतीय उत्तराधिकार अधिनियम के तहत।",
+     "ur": "مسلم خواتین کو مسلم پرسنل لا کے تحت مقررہ حصہ ملتا ہے۔ مسیحی اور پارسی خواتین کو انڈین سکسیشن ایکٹ کے تحت۔"
+    },
+    {
+     "en": "Stridhan (jewellery, gifts and money given to you) is always yours alone.",
+     "hi": "स्त्रीधन (आपको दिए गए गहने, तोहफ़े और पैसे) हमेशा सिर्फ़ आपका है।",
+     "ur": "استری دھن (آپ کو دیے گئے زیور، تحفے اور پیسے) ہمیشہ صرف آپ کا ہے۔"
+    },
+    {
+     "en": "A widow has a right to her husband's property and to stay in the shared home.",
+     "hi": "विधवा का पति की संपत्ति में और साझा घर में रहने का अधिकार है।",
+     "ur": "بیوہ کا شوہر کی جائیداد میں اور مشترکہ گھر میں رہنے کا حق ہے۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Do not sign any 'release' or 'relinquishment' paper giving up your share unless you truly want to. Get advice first.",
+     "hi": "अपना हिस्सा छोड़ने वाले किसी 'त्याग' काग़ज़ पर तब तक दस्तख़त न करें जब तक आप सच में न चाहें। पहले सलाह लें।",
+     "ur": "اپنا حصہ چھوڑنے والے کسی 'دستبرداری' کاغذ پر اس وقت تک دستخط نہ کریں جب تک آپ واقعی نہ چاہیں۔ پہلے مشورہ لیں۔"
+    },
+    {
+     "en": "Ask for copies of land records (in most states online) and the will, if there is one.",
+     "hi": "ज़मीन के रिकॉर्ड (ज़्यादातर राज्यों में ऑनलाइन) और वसीयत की कॉपी माँगें, अगर हो।",
+     "ur": "زمین کے ریکارڈ (زیادہ تر ریاستوں میں آن لائن) اور وصیت کی کاپی مانگیں، اگر ہو۔"
+    },
+    {
+     "en": "Get a free lawyer on 15100 or at the District Legal Services Authority in the court complex.",
+     "hi": "15100 पर या कोर्ट परिसर में ज़िला विधिक सेवा प्राधिकरण से मुफ़्त वकील लें।",
+     "ur": "15100 پر یا کورٹ کمپلیکس میں ضلع لیگل سروسز اتھارٹی سے مفت وکیل لیں۔"
+    }
+   ],
+   "helplines": [
+    "15100"
+   ],
+   "link": "https://nalsa.gov.in",
+   "link_label": "Official information"
+  },
+  {
+   "id": "marriage",
+   "ages": "all",
+   "icon": "favorite",
+   "title": {
+    "en": "Marriage, maintenance and divorce",
+    "hi": "विवाह, भरण-पोषण और तलाक़",
+    "ur": "شادی، نان نفقہ اور طلاق"
+   },
+   "law": {
+    "en": "Prohibition of Child Marriage Act, 2006; BNSS section 144; marriage laws",
+    "hi": "बाल विवाह प्रतिषेध अधिनियम, 2006; BNSS धारा 144; विवाह क़ानून",
+    "ur": "کم عمری کی شادی ممانعت قانون، 2006؛ BNSS دفعہ 144؛ شادی کے قوانین"
+   },
+   "summary": {
+    "en": "The legal age of marriage for a woman is 18. A wife, child or parent who cannot support herself can ask the court for monthly maintenance.",
+    "hi": "महिला की शादी की क़ानूनी उम्र 18 है। जो पत्नी, बच्चा या माता-पिता ख़ुद का ख़र्च नहीं उठा सकते, वे कोर्ट से मासिक भरण-पोषण माँग सकते हैं।",
+    "ur": "عورت کی شادی کی قانونی عمر 18 ہے۔ جو بیوی، بچہ یا والدین اپنا خرچ نہیں اٹھا سکتے، وہ عدالت سے ماہانہ نان نفقہ مانگ سکتے ہیں۔"
+   },
+   "points": [
+    {
+     "en": "Register your marriage. It protects your rights to maintenance, the home and inheritance.",
+     "hi": "अपनी शादी का पंजीकरण कराएँ। यह भरण-पोषण, घर और विरासत के आपके अधिकारों की रक्षा करता है।",
+     "ur": "اپنی شادی رجسٹر کرائیں۔ یہ نان نفقہ، گھر اور وراثت کے آپ کے حقوق کی حفاظت کرتا ہے۔"
+    },
+    {
+     "en": "Maintenance under BNSS section 144 (old CrPC 125) applies to women of every religion.",
+     "hi": "BNSS धारा 144 (पुरानी CrPC 125) के तहत भरण-पोषण हर धर्म की महिलाओं पर लागू है।",
+     "ur": "BNSS دفعہ 144 (پرانی CrPC 125) کے تحت نان نفقہ ہر مذہب کی خواتین پر لاگو ہے۔"
+    },
+    {
+     "en": "Instant triple talaq is void and a crime (2019 law).",
+     "hi": "तुरंत तीन तलाक़ अमान्य और अपराध है (2019 का क़ानून)।",
+     "ur": "فوری تین طلاق باطل اور جرم ہے (2019 کا قانون)۔"
+    },
+    {
+     "en": "Two adults of any religion can marry under the Special Marriage Act, 1954.",
+     "hi": "किसी भी धर्म के दो वयस्क विशेष विवाह अधिनियम, 1954 के तहत शादी कर सकते हैं।",
+     "ur": "کسی بھی مذہب کے دو بالغ اسپیشل میرج ایکٹ، 1954 کے تحت شادی کر سکتے ہیں۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "If a girl under 18 is being married, call 1098 or 112. The marriage can be stopped.",
+     "hi": "अगर 18 से कम उम्र की लड़की की शादी हो रही है, 1098 या 112 पर कॉल करें। शादी रोकी जा सकती है।",
+     "ur": "اگر 18 سے کم عمر لڑکی کی شادی ہو رہی ہے تو 1098 یا 112 پر کال کریں۔ شادی روکی جا سکتی ہے۔"
+    },
+    {
+     "en": "For maintenance, apply to the Family Court or magistrate. Ask for interim maintenance while the case runs.",
+     "hi": "भरण-पोषण के लिए फ़ैमिली कोर्ट या मजिस्ट्रेट को आवेदन दें। मामला चलने तक अंतरिम भरण-पोषण माँगें।",
+     "ur": "نان نفقہ کے لیے فیملی کورٹ یا مجسٹریٹ کو درخواست دیں۔ مقدمہ چلنے تک عبوری نان نفقہ مانگیں۔"
+    },
+    {
+     "en": "Use Hausla's letter drafter for a maintenance application, then take it to a free lawyer (15100).",
+     "hi": "भरण-पोषण आवेदन के लिए Hausla का पत्र लेखक इस्तेमाल करें, फिर मुफ़्त वकील (15100) के पास ले जाएँ।",
+     "ur": "نان نفقہ کی درخواست کے لیے Hausla کا خط لکھنے والا استعمال کریں، پھر مفت وکیل (15100) کے پاس لے جائیں۔"
+    }
+   ],
+   "helplines": [
+    "1098",
+    "15100",
+    "181"
+   ],
+   "link": "https://nalsa.gov.in",
+   "link_label": "Official information"
+  },
+  {
+   "id": "cyber",
+   "ages": "all",
+   "icon": "phonelink_lock",
+   "title": {
+    "en": "Online abuse and image misuse",
+    "hi": "ऑनलाइन दुर्व्यवहार और तस्वीरों का दुरुपयोग",
+    "ur": "آن لائن بدسلوکی اور تصاویر کا غلط استعمال"
+   },
+   "law": {
+    "en": "IT Act, 2000; IT Rules, 2021 and their 2026 changes; BNS section 78",
+    "hi": "IT अधिनियम, 2000; IT नियम, 2021 और 2026 के बदलाव; BNS धारा 78",
+    "ur": "IT ایکٹ، 2000؛ IT رولز، 2021 اور 2026 کی تبدیلیاں؛ BNS دفعہ 78"
+   },
+   "summary": {
+    "en": "Sharing intimate or morphed (including AI deepfake) images without consent, online stalking and sextortion are crimes. Platforms must remove such images quickly once you complain.",
+    "hi": "बिना सहमति निजी या बदली गई (AI डीपफ़ेक सहित) तस्वीरें फैलाना, ऑनलाइन पीछा करना और सेक्सटॉर्शन अपराध हैं। शिकायत के बाद प्लेटफ़ॉर्म को ऐसी तस्वीरें जल्दी हटानी होंगी।",
+    "ur": "بغیر اجازت نجی یا تبدیل شدہ (AI ڈیپ فیک سمیت) تصاویر پھیلانا، آن لائن پیچھا کرنا اور سیکس ٹارشن جرائم ہیں۔ شکایت کے بعد پلیٹ فارم کو ایسی تصاویر جلد ہٹانی ہوں گی۔"
+   },
+   "points": [
+    {
+     "en": "Since November 2025, a government SOP requires platforms to take down non-consensual intimate images within 24 hours of a complaint; the 2026 changes to the IT Rules shorten this to 2 hours for nude or morphed images.",
+     "hi": "नवंबर 2025 से सरकारी SOP के तहत प्लेटफ़ॉर्म को शिकायत के 24 घंटे में बिना सहमति वाली निजी तस्वीरें हटानी होती हैं; 2026 में IT नियमों के बदलाव ने नग्न या बदली गई तस्वीरों के लिए यह समय 2 घंटे कर दिया है।",
+     "ur": "نومبر 2025 سے سرکاری SOP کے تحت پلیٹ فارم کو شکایت کے 24 گھنٹے میں بغیر اجازت نجی تصاویر ہٹانی ہوتی ہیں؛ 2026 میں IT رولز کی تبدیلیوں نے برہنہ یا تبدیل شدہ تصاویر کے لیے یہ وقت 2 گھنٹے کر دیا ہے۔"
+    },
+    {
+     "en": "You are not to blame even if you shared a photo with someone you trusted.",
+     "hi": "अगर आपने किसी भरोसेमंद के साथ तस्वीर शेयर की थी, तब भी आप दोषी नहीं हैं।",
+     "ur": "اگر آپ نے کسی بھروسے والے کے ساتھ تصویر شیئر کی تھی، تب بھی آپ قصوروار نہیں ہیں۔"
+    },
+    {
+     "en": "Never pay a blackmailer. Paying almost always leads to more demands.",
+     "hi": "ब्लैकमेलर को कभी पैसे न दें। पैसे देने से लगभग हमेशा और माँगें आती हैं।",
+     "ur": "بلیک میلر کو کبھی پیسے نہ دیں۔ پیسے دینے سے تقریباً ہمیشہ مزید مطالبے آتے ہیں۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Take screenshots with the link, username and time. Then report and block the account.",
+     "hi": "लिंक, यूज़रनेम और समय के साथ स्क्रीनशॉट लें। फिर अकाउंट की शिकायत करें और ब्लॉक करें।",
+     "ur": "لنک، یوزر نیم اور وقت کے ساتھ اسکرین شاٹ لیں۔ پھر اکاؤنٹ کی شکایت کریں اور بلاک کریں۔"
+    },
+    {
+     "en": "Report on cybercrime.gov.in (choose 'women/child related crime'), call 1930, or go to any police station or One Stop Centre.",
+     "hi": "cybercrime.gov.in पर शिकायत करें ('महिला/बाल संबंधी अपराध' चुनें), 1930 पर कॉल करें, या किसी भी थाने या वन स्टॉप सेंटर जाएँ।",
+     "ur": "cybercrime.gov.in پر شکایت کریں ('خواتین/بچوں سے متعلق جرم' چنیں)، 1930 پر کال کریں، یا کسی بھی تھانے یا ون اسٹاپ سینٹر جائیں۔"
+    },
+    {
+     "en": "Use the platform's own report form too: it starts the takedown clock.",
+     "hi": "प्लेटफ़ॉर्म के अपने शिकायत फ़ॉर्म का भी उपयोग करें: इससे हटाने की समय-सीमा शुरू होती है।",
+     "ur": "پلیٹ فارم کا اپنا شکایت فارم بھی استعمال کریں: اس سے ہٹانے کی مدت شروع ہوتی ہے۔"
+    }
+   ],
+   "helplines": [
+    "1930",
+    "112",
+    "181"
+   ],
+   "link": "https://cybercrime.gov.in",
+   "link_label": "cybercrime.gov.in"
+  },
+  {
+   "id": "girls",
+   "ages": "under18",
+   "icon": "school",
+   "title": {
+    "en": "Rights of girls under 18",
+    "hi": "18 से कम उम्र की लड़कियों के अधिकार",
+    "ur": "18 سے کم عمر لڑکیوں کے حقوق"
+   },
+   "law": {
+    "en": "POCSO Act, 2012; Prohibition of Child Marriage Act, 2006; Right to Education Act, 2009",
+    "hi": "POCSO अधिनियम, 2012; बाल विवाह प्रतिषेध अधिनियम, 2006; शिक्षा का अधिकार अधिनियम, 2009",
+    "ur": "POCSO ایکٹ، 2012؛ کم عمری کی شادی ممانعت قانون، 2006؛ تعلیم کا حق قانون، 2009"
+   },
+   "summary": {
+    "en": "Your body is yours. Nobody, not even a relative, teacher or friend, may touch you in a way that feels wrong, show you sexual pictures, or ask you to keep such secrets.",
+    "hi": "आपका शरीर आपका है। कोई भी, चाहे रिश्तेदार, शिक्षक या दोस्त हो, आपको ग़लत तरीक़े से नहीं छू सकता, यौन तस्वीरें नहीं दिखा सकता, या ऐसे राज़ छुपाने को नहीं कह सकता।",
+    "ur": "آپ کا جسم آپ کا ہے۔ کوئی بھی، چاہے رشتہ دار، استاد یا دوست ہو، آپ کو غلط طریقے سے نہیں چھو سکتا، جنسی تصاویر نہیں دکھا سکتا، یا ایسے راز چھپانے کو نہیں کہہ سکتا۔"
+   },
+   "points": [
+    {
+     "en": "POCSO protects every child under 18. Cases are heard in special child-friendly courts, and your name is kept secret.",
+     "hi": "POCSO 18 से कम हर बच्चे की रक्षा करता है। मामले विशेष बाल-अनुकूल अदालतों में सुने जाते हैं, और आपका नाम गुप्त रखा जाता है।",
+     "ur": "POCSO 18 سے کم ہر بچے کی حفاظت کرتا ہے۔ مقدمات خصوصی بچوں کے لیے موزوں عدالتوں میں سنے جاتے ہیں، اور آپ کا نام خفیہ رکھا جاتا ہے۔"
+    },
+    {
+     "en": "Nobody can make you marry before 18. A child marriage can be stopped and cancelled.",
+     "hi": "कोई भी 18 से पहले आपकी शादी नहीं करा सकता। बाल विवाह रोका और रद्द किया जा सकता है।",
+     "ur": "کوئی بھی 18 سے پہلے آپ کی شادی نہیں کرا سکتا۔ کم عمری کی شادی روکی اور منسوخ کی جا سکتی ہے۔"
+    },
+    {
+     "en": "You have the right to free schooling up to age 14, and many scholarships for girls after that.",
+     "hi": "आपको 14 साल तक मुफ़्त पढ़ाई का अधिकार है, और उसके बाद लड़कियों के लिए कई छात्रवृत्तियाँ हैं।",
+     "ur": "آپ کو 14 سال تک مفت تعلیم کا حق ہے، اور اس کے بعد لڑکیوں کے لیے کئی وظائف ہیں۔"
+    },
+    {
+     "en": "It is never your fault, and telling is brave, not shameful.",
+     "hi": "यह कभी आपकी ग़लती नहीं, और बताना हिम्मत है, शर्म नहीं।",
+     "ur": "یہ کبھی آپ کی غلطی نہیں، اور بتانا ہمت ہے، شرم نہیں۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tell an adult you trust: a parent, teacher, school counsellor or relative.",
+     "hi": "किसी भरोसेमंद बड़े को बताएँ: माता-पिता, शिक्षक, स्कूल काउंसलर या रिश्तेदार।",
+     "ur": "کسی بھروسے والے بڑے کو بتائیں: والدین، استاد، اسکول کاؤنسلر یا رشتہ دار۔"
+    },
+    {
+     "en": "Call CHILDLINE 1098, any time, free. You do not have to give your name to ask for advice.",
+     "hi": "कभी भी, मुफ़्त में चाइल्डलाइन 1098 पर कॉल करें। सलाह के लिए नाम बताना ज़रूरी नहीं।",
+     "ur": "کسی بھی وقت، مفت چائلڈ لائن 1098 پر کال کریں۔ مشورے کے لیے نام بتانا ضروری نہیں۔"
+    },
+    {
+     "en": "If someone online asks for photos or threatens you, do not reply. Tell an adult and report at cybercrime.gov.in or 1930.",
+     "hi": "अगर कोई ऑनलाइन तस्वीरें माँगे या धमकाए, जवाब न दें। किसी बड़े को बताएँ और cybercrime.gov.in या 1930 पर शिकायत करें।",
+     "ur": "اگر کوئی آن لائن تصاویر مانگے یا دھمکائے تو جواب نہ دیں۔ کسی بڑے کو بتائیں اور cybercrime.gov.in یا 1930 پر شکایت کریں۔"
+    }
+   ],
+   "helplines": [
+    "1098",
+    "112",
+    "1930",
+    "14416"
+   ],
+   "link": "https://ncpcr.gov.in",
+   "link_label": "NCPCR"
+  },
+  {
+   "id": "seniors",
+   "ages": "60+",
+   "icon": "elderly_woman",
+   "title": {
+    "en": "Rights of older women",
+    "hi": "बुज़ुर्ग महिलाओं के अधिकार",
+    "ur": "بزرگ خواتین کے حقوق"
+   },
+   "law": {
+    "en": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "hi": "माता-पिता और वरिष्ठ नागरिकों का भरण-पोषण और कल्याण अधिनियम, 2007",
+    "ur": "والدین اور بزرگ شہریوں کی کفالت اور بہبود کا قانون، 2007"
+   },
+   "summary": {
+    "en": "Children and relatives who will inherit your property must look after you. You can claim monthly maintenance through a quick tribunal, without a lawyer.",
+    "hi": "आपकी संपत्ति के वारिस बनने वाले बच्चों और रिश्तेदारों को आपकी देखभाल करनी होगी। आप बिना वकील के एक तेज़ ट्रिब्यूनल से मासिक भरण-पोषण माँग सकती हैं।",
+    "ur": "آپ کی جائیداد کے وارث بننے والے بچوں اور رشتہ داروں کو آپ کی دیکھ بھال کرنی ہوگی۔ آپ بغیر وکیل کے ایک تیز ٹریبونل سے ماہانہ کفالت مانگ سکتی ہیں۔"
+   },
+   "points": [
+    {
+     "en": "If you gave property to a child on the condition that they care for you and they do not, the transfer can be cancelled.",
+     "hi": "अगर आपने देखभाल की शर्त पर बच्चे को संपत्ति दी और वे देखभाल नहीं करते, तो हस्तांतरण रद्द किया जा सकता है।",
+     "ur": "اگر آپ نے دیکھ بھال کی شرط پر بچے کو جائیداد دی اور وہ دیکھ بھال نہیں کرتے تو منتقلی منسوخ کی جا سکتی ہے۔"
+    },
+    {
+     "en": "Women aged 70 and over are covered by Ayushman Bharat (PM-JAY) for hospital care, whatever the family income.",
+     "hi": "70 और उससे अधिक उम्र की महिलाएँ परिवार की आय कुछ भी हो, अस्पताल इलाज के लिए आयुष्मान भारत (PM-JAY) में शामिल हैं।",
+     "ur": "70 اور اس سے زیادہ عمر کی خواتین خاندان کی آمدنی کچھ بھی ہو، اسپتال علاج کے لیے آیوشمان بھارت (PM-JAY) میں شامل ہیں۔"
+    },
+    {
+     "en": "Widows on low incomes can get a monthly pension under the National Social Assistance Programme (amount differs by state).",
+     "hi": "कम आय वाली विधवाओं को राष्ट्रीय सामाजिक सहायता कार्यक्रम के तहत मासिक पेंशन मिल सकती है (राशि राज्य के अनुसार अलग)।",
+     "ur": "کم آمدنی والی بیواؤں کو قومی سماجی امداد پروگرام کے تحت ماہانہ پنشن مل سکتی ہے (رقم ریاست کے لحاظ سے الگ)۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Call Elderline 14567 for help with pensions, abuse or loneliness.",
+     "hi": "पेंशन, दुर्व्यवहार या अकेलेपन में मदद के लिए एल्डरलाइन 14567 पर कॉल करें।",
+     "ur": "پنشن، بدسلوکی یا تنہائی میں مدد کے لیے ایلڈر لائن 14567 پر کال کریں۔"
+    },
+    {
+     "en": "Apply to the Maintenance Tribunal at the SDM's office.",
+     "hi": "SDM कार्यालय में भरण-पोषण ट्रिब्यूनल को आवेदन दें।",
+     "ur": "SDM دفتر میں کفالت ٹریبونل کو درخواست دیں۔"
+    },
+    {
+     "en": "Be careful with calls asking for bank details or OTPs: older people are often targeted by scams. Call 1930 if cheated.",
+     "hi": "बैंक विवरण या OTP माँगने वाली कॉल से सावधान रहें: बुज़ुर्ग अक्सर धोखेबाज़ों का निशाना होते हैं। ठगे जाने पर 1930 पर कॉल करें।",
+     "ur": "بینک تفصیلات یا OTP مانگنے والی کالوں سے ہوشیار رہیں: بزرگ اکثر دھوکے بازوں کا نشانہ ہوتے ہیں۔ ٹھگے جانے پر 1930 پر کال کریں۔"
+    }
+   ],
+   "helplines": [
+    "14567",
+    "1930",
+    "15100"
+   ],
+   "link": "https://socialjustice.gov.in",
+   "link_label": "Ministry of Social Justice"
+  },
+  {
+   "id": "legal_aid",
+   "ages": "all",
+   "icon": "balance",
+   "title": {
+    "en": "Free legal help",
+    "hi": "मुफ़्त क़ानूनी मदद",
+    "ur": "مفت قانونی مدد"
+   },
+   "law": {
+    "en": "Legal Services Authorities Act, 1987, section 12",
+    "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987, धारा 12",
+    "ur": "لیگل سروسز اتھارٹیز ایکٹ، 1987، دفعہ 12"
+   },
+   "summary": {
+    "en": "Every woman and child in India can get a free lawyer, free legal advice and free court fees, whatever her income.",
+    "hi": "भारत की हर महिला और बच्चे को उसकी आय चाहे जो हो, मुफ़्त वकील, मुफ़्त क़ानूनी सलाह और मुफ़्त कोर्ट फ़ीस मिल सकती है।",
+    "ur": "بھارت کی ہر عورت اور بچے کو اس کی آمدنی چاہے جو ہو، مفت وکیل، مفت قانونی مشورہ اور مفت کورٹ فیس مل سکتی ہے۔"
+   },
+   "points": [
+    {
+     "en": "Ask at the District Legal Services Authority (DLSA), usually inside the district court complex, or the taluk committee.",
+     "hi": "ज़िला विधिक सेवा प्राधिकरण (DLSA) में पूछें, जो आमतौर पर ज़िला कोर्ट परिसर में होता है, या तालुका समिति में।",
+     "ur": "ضلع لیگل سروسز اتھارٹی (DLSA) میں پوچھیں، جو عام طور پر ضلع کورٹ کمپلیکس میں ہوتی ہے، یا تعلقہ کمیٹی میں۔"
+    },
+    {
+     "en": "Lok Adalats settle many disputes quickly and without fees.",
+     "hi": "लोक अदालतें कई विवाद जल्दी और बिना फ़ीस के सुलझाती हैं।",
+     "ur": "لوک عدالتیں کئی تنازعات جلد اور بغیر فیس کے سلجھاتی ہیں۔"
+    }
+   ],
+   "steps": [
+    {
+     "en": "Call 15100 to talk to a panel lawyer.",
+     "hi": "पैनल वकील से बात करने के लिए 15100 पर कॉल करें।",
+     "ur": "پینل وکیل سے بات کرنے کے لیے 15100 پر کال کریں۔"
+    },
+    {
+     "en": "Or apply online on the NALSA legal services portal, or on plain paper at the DLSA.",
+     "hi": "या NALSA के विधिक सेवा पोर्टल पर ऑनलाइन, या DLSA में सादे काग़ज़ पर आवेदन दें।",
+     "ur": "یا NALSA کے لیگل سروسز پورٹل پر آن لائن، یا DLSA میں سادے کاغذ پر درخواست دیں۔"
+    }
+   ],
+   "helplines": [
+    "15100"
+   ],
+   "link": "https://nalsa.gov.in",
+   "link_label": "NALSA"
+  }
+ ]
+}

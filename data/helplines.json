@@ -1,0 +1,170 @@
+{
+ "checked": "21 December 2026",
+ "items": [
+  {
+   "id": "112",
+   "number": "112",
+   "tel": "112",
+   "hours": "24x7",
+   "ages": "all",
+   "tags": [
+    "emergency",
+    "safety"
+   ],
+   "name": {
+    "en": "Emergency (police, ambulance, fire)",
+    "hi": "आपातकाल (पुलिस, एम्बुलेंस, आग)",
+    "ur": "ایمرجنسی (پولیس، ایمبولینس، آگ)"
+   },
+   "what": {
+    "en": "Danger right now. Also on the 112 India app, which has an SOS button.",
+    "hi": "अभी ख़तरा है। 112 इंडिया ऐप पर भी, जिसमें SOS बटन है।",
+    "ur": "ابھی خطرہ ہے۔ 112 انڈیا ایپ پر بھی، جس میں SOS بٹن ہے۔"
+   }
+  },
+  {
+   "id": "181",
+   "number": "181",
+   "tel": "181",
+   "hours": "24x7",
+   "ages": "all",
+   "tags": [
+    "safety",
+    "violence"
+   ],
+   "name": {
+    "en": "Women Helpline",
+    "hi": "महिला हेल्पलाइन",
+    "ur": "خواتین ہیلپ لائن"
+   },
+   "what": {
+    "en": "Violence at home or outside, referral to police, One Stop Centre, legal aid and counselling. Works in 35 states and UTs.",
+    "hi": "घर या बाहर हिंसा; पुलिस, वन स्टॉप सेंटर, क़ानूनी मदद और काउंसलिंग तक पहुँच। 35 राज्यों और केंद्रशासित प्रदेशों में।",
+    "ur": "گھر یا باہر تشدد؛ پولیس، ون اسٹاپ سینٹر، قانونی مدد اور کاؤنسلنگ تک رسائی۔ 35 ریاستوں اور مرکز کے زیر انتظام علاقوں میں۔"
+   }
+  },
+  {
+   "id": "14490",
+   "number": "14490 / 7827170170",
+   "tel": "14490",
+   "hours": "24x7",
+   "ages": "18+",
+   "tags": [
+    "safety",
+    "violence",
+    "legal"
+   ],
+   "name": {
+    "en": "National Commission for Women (NCW)",
+    "hi": "राष्ट्रीय महिला आयोग (NCW)",
+    "ur": "قومی کمیشن برائے خواتین (NCW)"
+   },
+   "what": {
+    "en": "Register a complaint about violence or denial of rights. 14490 is the short code for 7827170170 (also on WhatsApp).",
+    "hi": "हिंसा या अधिकारों के हनन की शिकायत दर्ज करें। 14490, 7827170170 का छोटा नंबर है (व्हाट्सऐप पर भी)।",
+    "ur": "تشدد یا حقوق سے محرومی کی شکایت درج کریں۔ 14490، 7827170170 کا مختصر نمبر ہے (واٹس ایپ پر بھی)۔"
+   }
+  },
+  {
+   "id": "1098",
+   "number": "1098",
+   "tel": "1098",
+   "hours": "24x7",
+   "ages": "under18",
+   "tags": [
+    "child",
+    "safety"
+   ],
+   "name": {
+    "en": "CHILDLINE (under 18)",
+    "hi": "चाइल्डलाइन (18 से कम)",
+    "ur": "چائلڈ لائن (18 سے کم)"
+   },
+   "what": {
+    "en": "For any girl or boy under 18 who is unsafe, being abused or forced into marriage. Anyone can call for a child.",
+    "hi": "18 से कम उम्र का कोई भी बच्चा जो असुरक्षित है, जिसके साथ दुर्व्यवहार हो रहा है या जिसकी ज़बरदस्ती शादी हो रही है। कोई भी बच्चे के लिए कॉल कर सकता है।",
+    "ur": "18 سے کم عمر کا کوئی بھی بچہ جو غیر محفوظ ہے، جس کے ساتھ زیادتی ہو رہی ہے یا جس کی زبردستی شادی ہو رہی ہے۔ کوئی بھی بچے کے لیے کال کر سکتا ہے۔"
+   }
+  },
+  {
+   "id": "1930",
+   "number": "1930",
+   "tel": "1930",
+   "hours": "24x7",
+   "ages": "all",
+   "tags": [
+    "cyber"
+   ],
+   "name": {
+    "en": "Cyber crime helpline",
+    "hi": "साइबर अपराध हेल्पलाइन",
+    "ur": "سائبر کرائم ہیلپ لائن"
+   },
+   "what": {
+    "en": "Online fraud, blackmail, morphed or intimate images, stalking. Also report at cybercrime.gov.in.",
+    "hi": "ऑनलाइन धोखा, ब्लैकमेल, बदली गई या निजी तस्वीरें, पीछा करना। cybercrime.gov.in पर भी शिकायत करें।",
+    "ur": "آن لائن دھوکہ، بلیک میل، تبدیل شدہ یا نجی تصاویر، پیچھا کرنا۔ cybercrime.gov.in پر بھی شکایت کریں۔"
+   }
+  },
+  {
+   "id": "14416",
+   "number": "14416 / 1800-891-4416",
+   "tel": "14416",
+   "hours": "24x7",
+   "ages": "all",
+   "tags": [
+    "mental"
+   ],
+   "name": {
+    "en": "Tele-MANAS mental health",
+    "hi": "टेली-मानस मानसिक स्वास्थ्य",
+    "ur": "ٹیلی مانس ذہنی صحت"
+   },
+   "what": {
+    "en": "Free, private counselling in many languages, any time. For stress, sadness, panic or thoughts of self-harm.",
+    "hi": "कई भाषाओं में मुफ़्त, निजी काउंसलिंग, कभी भी। तनाव, उदासी, घबराहट या ख़ुद को नुकसान पहुँचाने के विचारों के लिए।",
+    "ur": "کئی زبانوں میں مفت، نجی کاؤنسلنگ، کسی بھی وقت۔ دباؤ، اداسی، گھبراہٹ یا خود کو نقصان پہنچانے کے خیالات کے لیے۔"
+   }
+  },
+  {
+   "id": "15100",
+   "number": "15100",
+   "tel": "15100",
+   "hours": "",
+   "ages": "all",
+   "tags": [
+    "legal"
+   ],
+   "name": {
+    "en": "Free legal aid (NALSA)",
+    "hi": "मुफ़्त क़ानूनी मदद (NALSA)",
+    "ur": "مفت قانونی مدد (NALSA)"
+   },
+   "what": {
+    "en": "Every woman can get a free lawyer, whatever her income. Talk to a panel lawyer.",
+    "hi": "हर महिला को मुफ़्त वकील मिल सकता है, चाहे उसकी आय कुछ भी हो। पैनल वकील से बात करें।",
+    "ur": "ہر عورت کو مفت وکیل مل سکتا ہے، چاہے اس کی آمدنی کچھ بھی ہو۔ پینل وکیل سے بات کریں۔"
+   }
+  },
+  {
+   "id": "14567",
+   "number": "14567",
+   "tel": "14567",
+   "hours": "8 am - 8 pm",
+   "ages": "60+",
+   "tags": [
+    "elder"
+   ],
+   "name": {
+    "en": "Elderline (senior citizens)",
+    "hi": "एल्डरलाइन (वरिष्ठ नागरिक)",
+    "ur": "ایلڈر لائن (بزرگ شہری)"
+   },
+   "what": {
+    "en": "Pension and scheme information, help with abuse or neglect, emotional support for older people.",
+    "hi": "पेंशन और योजनाओं की जानकारी, दुर्व्यवहार या उपेक्षा में मदद, बुज़ुर्गों के लिए भावनात्मक सहारा।",
+    "ur": "پنشن اور اسکیموں کی معلومات، بدسلوکی یا لاپروائی میں مدد، بزرگوں کے لیے جذباتی سہارا۔"
+   }
+  }
+ ]
+}

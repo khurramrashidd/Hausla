@@ -1,0 +1,11 @@
+line-length = 140
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731", "B008"]
+
+[lint.per-file-ignores]
+# Page text is written in English, Hindi and Urdu side by side; long lines keep each sentence whole.
+"views/*.py" = ["E501"]
+"hausla/i18n.py" = ["E501"]
