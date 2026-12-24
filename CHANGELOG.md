@@ -1,5 +1,10 @@
 # Changelog
 
+## Test setup only - 24 December 2026 (app version stays 1.0.0)
+
+- The tests now ignore `.streamlit/secrets.toml` and can no longer reach the real Firebase project.
+- `scripts/clean_test_data.py` finds and removes rows that older test runs may have saved there.
+
 ## 1.0.0 - 21 December 2026
 
 First release of Hausla: Women Rise Hub, a new Ibtidaa Tech product on Streamlit Community Cloud.
