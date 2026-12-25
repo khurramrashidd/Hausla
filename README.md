@@ -209,3 +209,8 @@ License). Pay data: PLFS 2025, Ministry of Statistics and Programme Implementati
 official Government of India websites linked in the app.
 
 © 2026 Ibtidaa Tech · [ibtidaatech.com](https://ibtidaatech.com) · ibtidaatech@gmail.com
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
